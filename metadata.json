@@ -1,0 +1,6 @@
+{
+  "name": "EPC Project Controls & Financial Forecasting Toolkit",
+  "description": "An independent EPC project financial performance and forecasting tool with WBS x CBS EVM, three-model EAC/ETC forecasting, and data validation gating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

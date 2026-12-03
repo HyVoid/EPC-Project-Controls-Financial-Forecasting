@@ -1,0 +1,275 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F5F5F2;
+  --surface: #FFFFFF;
+  --brand: #051C2C;
+  --accent: #2251FF;
+  --muted: #888888;
+  --ok: #00C853;
+  --danger: #D32F2F;
+  --warn: #D97706;
+  --input-bg: #FFFDE7;
+
+  /* Derived semantic surface & line tokens (all from CSS custom properties) */
+  --brand-4: color-mix(in srgb, var(--brand) 4%, transparent);
+  --brand-6: color-mix(in srgb, var(--brand) 6%, transparent);
+  --brand-10: color-mix(in srgb, var(--brand) 10%, transparent);
+  --brand-14: color-mix(in srgb, var(--brand) 14%, transparent);
+  --brand-20: color-mix(in srgb, var(--brand) 20%, transparent);
+  --brand-65: color-mix(in srgb, var(--brand) 65%, transparent);
+  --accent-8: color-mix(in srgb, var(--accent) 8%, transparent);
+  --accent-14: color-mix(in srgb, var(--accent) 14%, transparent);
+  --accent-35: color-mix(in srgb, var(--accent) 35%, transparent);
+  --ok-12: color-mix(in srgb, var(--ok) 12%, transparent);
+  --ok-text: color-mix(in srgb, var(--ok) 72%, var(--brand));
+  --danger-12: color-mix(in srgb, var(--danger) 12%, transparent);
+  --danger-text: var(--danger);
+  --warn-14: color-mix(in srgb, var(--warn) 14%, transparent);
+  --warn-text: color-mix(in srgb, var(--warn) 78%, var(--brand));
+  --input-border: color-mix(in srgb, var(--brand) 18%, transparent);
+  --shadow-card: 0 1px 3px color-mix(in srgb, var(--brand) 6%, transparent), 0 6px 18px color-mix(in srgb, var(--brand) 4%, transparent);
+  --shadow-card-hover: 0 4px 12px color-mix(in srgb, var(--brand) 8%, transparent), 0 12px 28px color-mix(in srgb, var(--brand) 7%, transparent);
+  --shadow-modal: 0 20px 50px color-mix(in srgb, var(--brand) 22%, transparent);
+  --backdrop: color-mix(in srgb, var(--brand) 42%, transparent);
+
+  --font-display: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg);
+    color: var(--brand);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.kpi-value {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.08;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.tw-card {
+  background-color: var(--surface);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tw-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.tw-insight {
+  border-left: 3px solid var(--accent);
+  background-color: var(--brand-4);
+  border-radius: 0 8px 8px 0;
+}
+
+.tw-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tw-table th {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  font-size: 11px;
+  color: var(--brand);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--brand-14);
+  background-color: var(--brand-4);
+  white-space: nowrap;
+  text-align: left;
+}
+
+.tw-table th.num,
+.tw-table td.num {
+  text-align: right;
+}
+
+.tw-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--brand-6);
+  color: var(--brand);
+  vertical-align: middle;
+}
+
+.tw-table tbody tr:hover {
+  background-color: var(--brand-4);
+}
+
+.tw-table tfoot td,
+.tw-table tr.tw-total-row td {
+  font-weight: 600;
+  background-color: var(--brand-6);
+  border-top: 1.5px solid var(--brand-20);
+  border-bottom: 1.5px solid var(--brand-20);
+}
+
+.tw-input {
+  background-color: var(--input-bg);
+  color: var(--brand);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 13px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.tw-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-14);
+}
+
+.tw-input-cell {
+  width: 100%;
+  min-width: 72px;
+  background-color: var(--input-bg);
+  color: var(--brand);
+  border: 1px solid var(--input-border);
+  border-radius: 5px;
+  padding: 4px 7px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.tw-input-cell:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-14);
+}
+
+.tw-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-radius: 9999px;
+  padding: 2px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.tw-pill-ok {
+  background-color: var(--ok-12);
+  color: var(--ok-text);
+}
+
+.tw-pill-warn {
+  background-color: var(--warn-14);
+  color: var(--warn-text);
+}
+
+.tw-pill-danger {
+  background-color: var(--danger-12);
+  color: var(--danger-text);
+}
+
+.tw-pill-neutral {
+  background-color: var(--brand-10);
+  color: var(--brand);
+}
+
+.tw-matrix-cell {
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), filter 150ms ease;
+}
+
+.tw-matrix-cell:hover {
+  transform: scale(1.04);
+  filter: brightness(0.95);
+}
+
+.tw-bar-track {
+  height: 5px;
+  border-radius: 9999px;
+  background-color: var(--brand-10);
+  overflow: hidden;
+}
+
+.tw-bar-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background-color: var(--accent);
+  transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tw-view-enter {
+  animation: fadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tw-view-enter {
+    animation: none;
+  }
+  .tw-card,
+  .tw-matrix-cell,
+  .tw-bar-fill {
+    transition: none;
+  }
+}
+
+/* Custom subtle scrollbar for wide data tables */
+.tw-scroll::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+
+.tw-scroll::-webkit-scrollbar-track {
+  background: var(--brand-4);
+  border-radius: 9999px;
+}
+
+.tw-scroll::-webkit-scrollbar-thumb {
+  background: var(--brand-20);
+  border-radius: 9999px;
+}
