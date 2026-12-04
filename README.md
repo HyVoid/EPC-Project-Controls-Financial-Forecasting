@@ -1,4 +1,5 @@
 # EPC Project Controls & Financial Forecasting Toolkit
+<img width="1920" height="968" alt="image" src="https://github.com/user-attachments/assets/3bb08207-3e31-4c11-9069-df6cf9f16b41" />
 
 [![Made by Theseus Workshop](https://img.shields.io/badge/Made%20by-Theseus%20Workshop-1F4E78)](https://theseusworkshop.com)
 [![Apache License 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
