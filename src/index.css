@@ -9,6 +9,7 @@
   --ok: #00C853;
   --danger: #D32F2F;
   --warn: #D97706;
+  --excel: #217346;
   --input-bg: #FFFDE7;
 
   /* Derived semantic surface & line tokens (all from CSS custom properties) */
@@ -21,6 +22,9 @@
   --accent-8: color-mix(in srgb, var(--accent) 8%, transparent);
   --accent-14: color-mix(in srgb, var(--accent) 14%, transparent);
   --accent-35: color-mix(in srgb, var(--accent) 35%, transparent);
+  --excel-8: color-mix(in srgb, var(--excel) 8%, transparent);
+  --excel-16: color-mix(in srgb, var(--excel) 16%, transparent);
+  --excel-hover: color-mix(in srgb, var(--excel) 86%, var(--brand));
   --ok-12: color-mix(in srgb, var(--ok) 12%, transparent);
   --ok-text: color-mix(in srgb, var(--ok) 72%, var(--brand));
   --danger-12: color-mix(in srgb, var(--danger) 12%, transparent);
@@ -273,3 +277,53 @@
   background: var(--brand-20);
   border-radius: 9999px;
 }
+
+.tw-btn-excel {
+  background-color: var(--excel);
+  color: var(--surface);
+  border: 1px solid var(--excel);
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.tw-btn-excel:hover {
+  background-color: var(--excel-hover);
+}
+
+.tw-btn-excel-outline {
+  background-color: var(--surface);
+  color: var(--excel);
+  border: 1px solid var(--excel);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.tw-btn-excel-outline:hover {
+  background-color: var(--excel-8);
+}
+
+.tw-btn-ghost-nav {
+  background-color: transparent;
+  color: var(--brand-65);
+  border: 1px solid var(--brand-14);
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.tw-btn-ghost-nav:hover {
+  background-color: var(--brand-4);
+  color: var(--brand);
+  border-color: var(--brand-20);
+}
+
+@media print {
+  header,
+  .tw-no-print {
+    display: none !important;
+  }
+  body {
+    background-color: var(--surface) !important;
+  }
+  .tw-card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}
+

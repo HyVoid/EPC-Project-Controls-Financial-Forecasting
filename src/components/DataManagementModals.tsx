@@ -1,8 +1,9 @@
 import React, { useRef, useState } from 'react';
-import { Download, Upload, FileSpreadsheet, RotateCcw, X, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { Download, Upload, FileSpreadsheet, RotateCcw, X, CheckCircle2, AlertTriangle, Printer } from 'lucide-react';
 import { ComputedWorkbook, SheetId, WorkbookData } from '../engine/types';
 import { CSV_TABLE_SPECS, CsvTargetTable, buildCsvTemplate, parseCsvForTable } from '../engine/csv';
 import { formatTimestamp } from '../engine/format';
+import { EXTERNAL_LINKS } from '../engine/links';
 import { ActionButton, StatusPill } from './ui';
 
 export function DataToolsBar({
@@ -30,9 +31,9 @@ export function DataToolsBar({
 
   return (
     <div
-      className="border-b"
+      className="border-b tw-no-print"
       style={{
-        backgroundColor: 'var(--surface)',
+        backgroundColor: 'var(--bg)',
         borderColor: 'var(--brand-10)',
       }}
     >
@@ -56,6 +57,15 @@ export function DataToolsBar({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <ActionButton
+            variant="secondary"
+            onClick={() => window.print()}
+            ariaLabel="Print or Save Summary PDF"
+          >
+            <Printer className="w-3.5 h-3.5" aria-hidden="true" />
+            Print Summary
+          </ActionButton>
+
           <ActionButton variant="secondary" onClick={onExportBackup} ariaLabel="Export Backup JSON">
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
             Export Backup
@@ -94,6 +104,24 @@ export function DataToolsBar({
             Reset Data
           </ActionButton>
         </div>
+      </div>
+
+      {/* Position 3: Calm contextual handoff beside export/save controls */}
+      <div
+        className="max-w-[1400px] mx-auto px-5 md:px-10 pb-2 flex flex-wrap items-center justify-end gap-x-2 gap-y-1 text-[11.5px]"
+        style={{ color: 'var(--muted)' }}
+        data-testid="export-excel-handoff"
+      >
+        <span>Want reusable offline monthly files &amp; protected audit sheets?</span>
+        <a
+          href={EXTERNAL_LINKS.excelToolkit}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold hover:underline whitespace-nowrap"
+          style={{ color: 'var(--excel)' }}
+        >
+          Get the .xlsx Toolkit &rarr;
+        </a>
       </div>
 
       {feedbackMessage && (

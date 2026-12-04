@@ -1,18 +1,21 @@
 import React, { useState } from 'react';
 import { ArrowRight, ShieldAlert, AlertTriangle, CheckCircle2 } from 'lucide-react';
-import { ComputedWorkbook, SheetId, WorkbookData } from '../engine/types';
+import { ComputedWorkbook, EACMethod, SheetId, WorkbookData } from '../engine/types';
 import { formatCurrency, formatNumber, formatPercent } from '../engine/format';
 import { ActionButton, InlineBar, InsightBlock, SectionHeader, SheetCard, StatusPill } from '../components/ui';
 import { CBSStackChart, SCurveChart, WBSQuadrantBubbleChart } from '../components/Charts';
+import { ExcelToolkitCallout } from '../components/ExcelCta';
 
 export function ExecutiveDashboardView({
   workbook,
   computed,
   onNavigate,
+  onChangeEacMethod,
 }: {
   workbook: WorkbookData;
   computed: ComputedWorkbook;
   onNavigate: (sheet: SheetId) => void;
+  onChangeEacMethod: (method: EACMethod) => void;
 }) {
   const [selectedWbs, setSelectedWbs] = useState<string>('ALL');
   const [selectedCbs, setSelectedCbs] = useState<string>('ALL');
@@ -62,6 +65,26 @@ export function ExecutiveDashboardView({
         subtitle={`${control.projectId} · ${control.contractType} · Reporting Date: ${control.reportingDate || 'Not Set'} · Active Model: ${control.eacMethod} · EV Basis: ${control.cbsEvMode}`}
         actions={
           <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center gap-1 p-0.5 rounded-lg" style={{ backgroundColor: 'var(--brand-6)' }} role="group" aria-label="Switch EAC Model">
+              {(['Budget-based', 'CPI', 'CPI*SPI'] as EACMethod[]).map((method) => {
+                const active = control.eacMethod === method;
+                return (
+                  <button
+                    key={method}
+                    type="button"
+                    onClick={() => onChangeEacMethod(method)}
+                    className="px-2.5 py-1 rounded-md text-[11.5px] font-medium whitespace-nowrap cursor-pointer transition-colors"
+                    style={{
+                      backgroundColor: active ? 'var(--surface)' : 'transparent',
+                      color: active ? 'var(--accent)' : 'var(--brand-65)',
+                      boxShadow: active ? 'var(--shadow-card)' : 'none',
+                    }}
+                  >
+                    {method === 'CPI*SPI' ? 'CPI × SPI' : method}
+                  </button>
+                );
+              })}
+            </div>
             <div className="text-right text-[12px]">
               <div style={{ color: 'var(--muted)' }}>Forecast Confidence</div>
               <div className="font-semibold" style={{ color: 'var(--brand)' }} data-testid="dashboard-confidence">
@@ -262,6 +285,9 @@ export function ExecutiveDashboardView({
           </div>
         </SheetCard>
       </div>
+
+      {/* Position 2: Calm horizontal callout right after core forecast results */}
+      <ExcelToolkitCallout />
 
       {/* Row 2: Two Charts (CBS Stack + WBS Quadrant Bubble) */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">

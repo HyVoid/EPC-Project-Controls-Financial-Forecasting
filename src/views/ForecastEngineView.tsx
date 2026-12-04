@@ -13,6 +13,7 @@ import {
 } from '../engine/types';
 import { formatCurrency, formatNumber, formatPercent, uid } from '../engine/format';
 import { ActionButton, InlineBar, InsightBlock, SectionHeader, SheetCard, StatusPill } from '../components/ui';
+import { ExcelToolkitCallout } from '../components/ExcelCta';
 
 type P1Tab = 'cashflow' | 'variations' | 'risks' | 'contingency' | 'fx';
 
@@ -158,6 +159,9 @@ export function ForecastEngineView({
           </div>
         </SheetCard>
       </div>
+
+      {/* Position 2: Calm horizontal callout right below Profit Forecast & 3-Model Sensitivity */}
+      <ExcelToolkitCallout />
 
       {/* Stage A: tbl_Forecast_WBS */}
       <SheetCard className="p-5">

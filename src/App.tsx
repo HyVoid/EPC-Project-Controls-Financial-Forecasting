@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { ArrowUpRight, BookOpen } from 'lucide-react';
 import { SheetId, WorkbookData } from './engine/types';
 import { computeWorkbook } from './engine/formulas';
 import { createSeedWorkbookData } from './engine/seedData';
+import { EXTERNAL_LINKS } from './engine/links';
 import {
   createBackupJson,
   loadWorkbookFromStorage,
@@ -127,7 +129,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col" style={{ backgroundColor: 'var(--bg)', color: 'var(--brand)' }}>
-      {/* Sticky Top Horizontal Navigation Bar (56px, white surface, 1px bottom divider) */}
+      {/* Position 1: Sticky Top Horizontal Navigation Bar (56px, white surface, 1px bottom divider) */}
       <header
         className="sticky top-0 z-40 h-14 border-b flex items-center"
         style={{
@@ -135,29 +137,62 @@ export default function App() {
           borderColor: 'var(--brand-14)',
         }}
       >
-        <div className="w-full max-w-[1400px] mx-auto px-5 md:px-10 flex items-center justify-between gap-6">
-          {/* Left: Brand Theseus Workshop + One-line Product Description */}
-          <div className="flex items-baseline gap-3 min-w-0 shrink-0">
+        <div className="w-full max-w-[1400px] mx-auto px-5 md:px-10 flex items-center justify-between gap-4">
+          {/* Left: Product title + Made by Theseus Workshop subtitle */}
+          <div className="flex items-baseline gap-2.5 min-w-0">
             <button
               type="button"
               onClick={() => navigateTo('dashboard')}
-              className="font-display text-[20px] font-semibold tracking-tight whitespace-nowrap cursor-pointer"
+              className="font-display text-[19px] sm:text-[20px] font-semibold tracking-tight whitespace-nowrap truncate cursor-pointer"
               style={{ color: 'var(--brand)' }}
             >
-              Theseus Workshop
+              EPC Project Controls &amp; Forecasting
             </button>
             <span
-              className="hidden xl:inline text-[12px] whitespace-nowrap truncate max-w-[270px]"
+              className="hidden md:inline text-[12px] whitespace-nowrap shrink-0"
               style={{ color: 'var(--muted)' }}
             >
-              EPC Project Controls &amp; Financial Forecasting
+              Made by Theseus Workshop
             </span>
           </div>
 
-          {/* Right: 9 Workbook Worksheet Tabs */}
+          {/* Right: Two quiet CTAs (GitHub Ghost + Excel Green Outline) */}
+          <div className="flex items-center gap-2.5 shrink-0">
+            <a
+              href={EXTERNAL_LINKS.githubReadme}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="tw-btn-ghost-nav hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[12px] font-medium whitespace-nowrap shrink-0 no-underline"
+            >
+              <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
+              Methodology &amp; Guide (GitHub)
+            </a>
+            <a
+              href={EXTERNAL_LINKS.excelToolkit}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="tw-btn-excel-outline inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[12px] font-semibold whitespace-nowrap shrink-0 no-underline"
+              data-testid="header-excel-cta"
+            >
+              Get Excel Version (.xlsx)
+              <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </header>
+
+      {/* Workbook 9-Sheet Tab Navigation Strip */}
+      <div
+        className="border-b tw-no-print"
+        style={{
+          backgroundColor: 'var(--surface)',
+          borderColor: 'var(--brand-10)',
+        }}
+      >
+        <div className="max-w-[1400px] mx-auto px-5 md:px-10">
           <nav
             aria-label="Workbook Worksheets"
-            className="flex items-center gap-1 overflow-x-auto tw-scroll h-14"
+            className="flex items-center gap-1 overflow-x-auto tw-scroll h-11"
           >
             {NAV_TABS.map((tab) => {
               const isActive = activeSheet === tab.id;
@@ -168,7 +203,7 @@ export default function App() {
                   onClick={() => navigateTo(tab.id)}
                   title={tab.sheetName}
                   aria-current={isActive ? 'page' : undefined}
-                  className="relative h-full px-2.5 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer transition-colors"
+                  className="relative h-full px-3 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer transition-colors"
                   style={{
                     color: isActive ? 'var(--brand)' : 'var(--muted)',
                     fontWeight: isActive ? 600 : 500,
@@ -187,9 +222,9 @@ export default function App() {
             })}
           </nav>
         </div>
-      </header>
+      </div>
 
-      {/* Persistent Data Management & Last Saved Bar */}
+      {/* Persistent Data Management, Last Saved & Position 3 Export Handoff Bar */}
       <DataToolsBar
         lastSavedAt={lastSavedAt}
         computed={computed}
@@ -209,6 +244,9 @@ export default function App() {
             workbook={workbook}
             computed={computed}
             onNavigate={navigateTo}
+            onChangeEacMethod={(method) =>
+              mutateWorkbook((prev) => ({ ...prev, control: { ...prev.control, eacMethod: method } }))
+            }
           />
         )}
 
@@ -287,13 +325,67 @@ export default function App() {
         )}
       </main>
 
-      {/* Footer Disclaimer */}
-      <footer className="border-t py-5 mt-8" style={{ borderColor: 'var(--brand-10)' }}>
-        <div className="max-w-[1400px] mx-auto px-5 md:px-10 flex flex-wrap items-center justify-between gap-2 text-[12px]" style={{ color: 'var(--muted)' }}>
-          <span>
-            All data in this tool is stored in your browser&apos;s localStorage. The page itself does not retain any user data.
-          </span>
-          <span>Theseus Workshop · EPC Project Controls &amp; Financial Forecasting Toolkit</span>
+      {/* Footer — Brand Long-Term Equity & Disclaimers */}
+      <footer className="border-t py-7 mt-10" style={{ borderColor: 'var(--brand-10)', backgroundColor: 'var(--surface)' }}>
+        <div className="max-w-[1400px] mx-auto px-5 md:px-10 space-y-3">
+          <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2">
+            <div>
+              <div className="font-display text-[17px] font-semibold" style={{ color: 'var(--brand)' }}>
+                Made by Theseus Workshop &mdash; Professional Knowledge, Made Practical.
+              </div>
+              <div className="text-[12.5px] mt-0.5" style={{ color: 'var(--brand-65)' }}>
+                Stay Curious. Choose Thoughtfully. Deliver Reliably.
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px]">
+              <a
+                href={EXTERNAL_LINKS.githubReadme}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium hover:underline"
+                style={{ color: 'var(--brand)' }}
+              >
+                Methodology &amp; Source on GitHub
+              </a>
+              <span aria-hidden="true" style={{ color: 'var(--brand-20)' }}>
+                &middot;
+              </span>
+              <a
+                href={EXTERNAL_LINKS.excelToolkit}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold hover:underline"
+                style={{ color: 'var(--excel)' }}
+              >
+                Downloadable Excel Toolkit
+              </a>
+              <span aria-hidden="true" style={{ color: 'var(--brand-20)' }}>
+                &middot;
+              </span>
+              <a
+                href={EXTERNAL_LINKS.moreTools}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium hover:underline"
+                style={{ color: 'var(--brand)' }}
+              >
+                More Tools by Theseus Workshop
+              </a>
+            </div>
+          </div>
+
+          <div
+            className="pt-3 border-t space-y-1 text-[11.5px] leading-relaxed"
+            style={{ borderColor: 'var(--brand-10)', color: 'var(--muted)' }}
+          >
+            <p className="m-0">
+              Disclaimer: Supports structured project-control analysis; does not replace ERP systems, certified quantity surveying, or formal financial and contractual review.
+            </p>
+            <p className="m-0">
+              All data in this tool is stored in your browser&apos;s localStorage. The page itself does not retain any user data.
+            </p>
+          </div>
         </div>
       </footer>
 
