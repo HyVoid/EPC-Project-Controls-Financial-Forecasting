@@ -13,7 +13,7 @@
 > Use the browser-based version for immediate access. For offline operation, permanent project records, audit trails, and repeated monthly reporting, the Excel version is available with a 30-day, no-questions-asked money-back guarantee.
 >
 > - 🌐 **[Open in Browser](#)** — Browser-based version
-> - 📥 **[Get the Excel Version](#)** — Downloadable Excel toolkit
+> - 📥 **[Get the Excel Version](https://theseusworkshop.com/l/luakp)** — Downloadable Excel toolkit
 >
 > *Publication note: Replace these two access links with the actual browser demo and Excel distribution URLs before release.*
 
