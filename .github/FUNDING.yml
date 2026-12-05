@@ -1,5 +1,6 @@
 # Links displayed in the repository's "Sponsor" button
 # Points cleanly to the Excel toolkit page and Theseus Workshop store
+# UTM taxonomy: utm_source=github, utm_medium=github_sponsor_btn (per placement)
 custom:
-  - https://theseusworkshop.com/l/luakp
-  - https://theseusworkshop.com
+  - https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=github_sponsor_btn
+  - https://theseusworkshop.com?utm_source=github&utm_medium=github_sponsor_btn

@@ -12,7 +12,7 @@
 > **Two ways to use this framework:**
 >
 > - 🌐 **[Open the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** — A complete, immediately usable browser tool to test EPC forecasting scenarios and explore how cost, schedule, and commitments interact. No signup. No installation.
-> - 📥 **[Get the Downloadable Excel Toolkit](https://theseusworkshop.com/l/luakp)** — Built for ongoing weekly or monthly EPC reporting, offline project files, custom WBS-CBS cost structures, 11 automated validation checks, and printable management summaries. Includes a 30-day, no-questions-asked money-back guarantee.
+> - 📥 **[Get the Downloadable Excel Toolkit](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_hero)** — Built for ongoing weekly or monthly EPC reporting, offline project files, custom WBS-CBS cost structures, 11 automated validation checks, and printable management summaries. Includes a 30-day, no-questions-asked money-back guarantee.
 
 ---
 
@@ -212,7 +212,7 @@ You do not need to be a spreadsheet engineer to walk into a month-end review wit
 > Testing the logic in the browser shows you *why* reconciled forecasting matters. When you want that same clarity on tap for every upcoming weekly or monthly reporting cutoff — using your own local exports, custom WBS-CBS structure, and offline management archives — the downloadable Excel workbook is ready to put to work right away.
 >
 > * 🌐 **[Step 1: Explore the Logic in the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** *(instant scenario sandbox — no signup)*
-> * 📥 **[Step 2: Download the Reusable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp)** *(paste your data, refresh, and reuse every month — zero VBA, includes populated Solar+BESS Demo + Clean Blank Master + User Guide, backed by a 30-day money-back guarantee)*
+> * 📥 **[Step 2: Download the Reusable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_step4)** *(paste your data, refresh, and reuse every month — zero VBA, includes populated Solar+BESS Demo + Clean Blank Master + User Guide, backed by a 30-day money-back guarantee)*
 
 > **Why cumulative replacement — and what is the trade-off?**
 > Replacing full cumulative datasets each cycle keeps the workbook lightweight, avoids duplicate-row append errors, and requires zero database administration. The honest trade-off: while cumulative Actual Cost curves reconstruct automatically from transaction dates, overwriting prior periods means **past-period CPI/SPI/EAC forecast snapshots are not automatically stored inside the core P0 workflow**. Teams needing month-over-month forecast trend charts can append a single summary row each month to an optional snapshot log (detailed in the Technical Reference below).
@@ -234,7 +234,7 @@ Both formats apply the exact same underlying EPC forecasting methodology. Pick t
 | **Guarantee** | Complete free tool, available anytime | 30-day, no-questions-asked money-back guarantee |
 
 * 🌐 **[Launch the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)**
-* 📥 **[Get the Complete Excel Toolkit on Theseus Workshop](https://theseusworkshop.com/l/luakp)**
+* 📥 **[Get the Complete Excel Toolkit on Theseus Workshop](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_compare)**
 
 ---
 
