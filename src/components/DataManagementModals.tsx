@@ -114,7 +114,7 @@ export function DataToolsBar({
       >
         <span>Want reusable offline monthly files &amp; protected audit sheets?</span>
         <a
-          href={EXTERNAL_LINKS.excelToolkit}
+          href={EXTERNAL_LINKS.excelToolkitHandoff}
           target="_blank"
           rel="noopener noreferrer"
           className="font-semibold hover:underline whitespace-nowrap"

@@ -168,7 +168,7 @@ export default function App() {
               Methodology &amp; Guide (GitHub)
             </a>
             <a
-              href={EXTERNAL_LINKS.excelToolkit}
+              href={EXTERNAL_LINKS.excelToolkitHeader}
               target="_blank"
               rel="noopener noreferrer"
               className="tw-btn-excel-outline inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[12px] font-semibold whitespace-nowrap shrink-0 no-underline"
@@ -352,7 +352,7 @@ export default function App() {
                 &middot;
               </span>
               <a
-                href={EXTERNAL_LINKS.excelToolkit}
+                href={EXTERNAL_LINKS.excelToolkitFooter}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold hover:underline"

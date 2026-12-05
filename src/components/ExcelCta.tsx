@@ -24,7 +24,7 @@ export function ExcelToolkitCallout() {
 
       <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
         <a
-          href={EXTERNAL_LINKS.excelToolkit}
+          href={EXTERNAL_LINKS.excelToolkitResultCta}
           target="_blank"
           rel="noopener noreferrer"
           className="tw-btn-excel inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg text-[12.5px] font-semibold whitespace-nowrap shrink-0 no-underline"
