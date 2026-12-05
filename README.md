@@ -180,14 +180,39 @@ Under the conservative **$\text{CPI} \times \text{SPI}$** view (EAC approx. USD 
 
 ---
 
-## How the Monthly Reporting Cycle Runs (4 Steps)
+## Step-by-Step Tutorial: How to Run a Monthly EPC Cost & Profit Forecast (Without Rebuilding Formulas)
 
-The toolkit uses a **full cumulative replacement workflow** — set your structure once, then replace cumulative exports each week or month without manually appending historical rows or repairing broken formulas.
+The financial logic behind EPC project controls is intricate — **which is exactly why you should not have to rebuild formulas or troubleshoot broken links every month.**
 
-1. **Configure Rules Once (`01_CONTROL_PANEL` & `02_PROJECT_STRUCTURE`):** Enter contract value, reporting date, baseline version, selected EAC model, CPI/SPI warning thresholds, accrual toggle, and WBS-CBS master mappings.
-2. **Paste Latest Cumulative Exports (`Sheets 03–06`):** Paste values from your existing accounting, procurement, and progress exports into clearly color-coded blue input tables. Editable input columns remain cleanly separated from protected calculation and validation columns.
-3. **Run the Validation Gate (`11 Automated Checks`):** Refresh (`Ctrl + Alt + F5`). Verify the global model status reads `PASS` (or review flagged `WARNING` items). Any `BLOCKED` exception points directly to the row needing attention.
-4. **Review Dashboard & Archive PDF (`09_EXECUTIVE_DASHBOARD`):** Inspect project KPIs, S-Curve, CBS cost exposure stack, WBS CPI-vs-SPI bubble matrix, interactive WBS/CBS slicers, and exception lists, then export a static PDF report for the reporting period.
+You do not need to be a spreadsheet engineer to walk into a month-end review with clear, defensible project forecasts. Because all auto-matching lookup rules, structured Excel Tables, and validation checks are already pre-wired behind the scenes, you do not even need to drag fill handles or double-click cells to copy formulas down. Follow these four steps to move from raw project exports to clear commercial priorities in minutes — freeing up your peak project weeks for site execution, contractor management, and protecting margin.
+
+### Step 1 — Test the Logic First, Then Set Your Reporting Rules Once (`01_CONTROL_PANEL` & `02_PROJECT_STRUCTURE`)
+
+* **Want to see how the mechanics react before touching your own files?** Open the **[Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** right now — no signup or installation — and adjust physical progress, accruals, and open purchase orders to watch how EAC and final margin respond in real time.
+* **Setting up your live project in Excel:** Enter your contract value, reporting cutoff date, approved baseline version, EAC forecasting model (`Budget-based`, `CPI`, or `CPI*SPI`), CPI/SPI warning thresholds, and WBS-CBS master mappings once. Those rules govern every future reporting cycle automatically.
+
+### Step 2 — Paste Your Latest Project Exports Directly (`Sheets 03–06` — Zero Formula Dragging)
+
+* Clear only the light-blue editable input columns in **Budget Baseline (`03`)**, **Actual Cost (`04`)**, **Open Commitments (`05`)**, and **Progress & Schedule (`06`)**.
+* Paste your latest cumulative ERP, accounting, procurement, and site progress exports using **Paste Values** (`Ctrl + Shift + V` or `Alt + E + S + V`).
+* **Auto-matching calculation rules handle the rest:** Because every input sheet uses native structured Excel Tables (`Ctrl + T`) cleanly separated from protected calculation layers, helper checks and cross-sheet lookups expand and synchronize automatically — **no double-clicking fill handles, no copying formulas down row by row, and no manually appending historical transactions.**
+
+### Step 3 — Run One-Click Refresh & Automated 11-Check Verification (`Ctrl + Alt + F5`)
+
+* Press **`Ctrl + Alt + F5`** to refresh the EVM engine, three-scenario EAC forecast engine, and dashboard slicers in one step.
+* Glance at the governance banner on `01_CONTROL_PANEL` to verify **`PASS`** status. If a duplicate transaction ID, unmapped WBS/CBS code, foreign-currency PO mismatch, or out-of-range progress entry slipped into your source export, the **11 automated validation checks** flag the exact row immediately — catching data errors before your review meeting ever starts.
+
+### Step 4 — Spot Your Decision Priorities & Reuse the Same Workbook Every Month (`09_EXECUTIVE_DASHBOARD`)
+
+* Open the single-page 16:9 **Executive Dashboard** to review your reconciled **BAC vs. EAC, Remaining ETC, Open PO Coverage, S-Curve, WBS CPI-vs-SPI Performance Matrix, and Forecast Profit Margin** at a glance.
+* Click the interactive **WBS and CBS slicers** to isolate exactly which work package or cost category (equipment, installation, labor, subcontracting) is driving an overrun, then export a clean static PDF report for leadership.
+
+> **Ready to move from a one-time scenario check to a reusable monthly workflow?**
+>
+> Testing the logic in the browser shows you *why* reconciled forecasting matters. When you want that same clarity on tap for every upcoming weekly or monthly reporting cutoff — using your own local exports, custom WBS-CBS structure, and offline management archives — the downloadable Excel workbook is ready to put to work right away.
+>
+> * 🌐 **[Step 1: Explore the Logic in the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** *(instant scenario sandbox — no signup)*
+> * 📥 **[Step 2: Download the Reusable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp)** *(paste your data, refresh, and reuse every month — zero VBA, includes populated Solar+BESS Demo + Clean Blank Master + User Guide, backed by a 30-day money-back guarantee)*
 
 > **Why cumulative replacement — and what is the trade-off?**
 > Replacing full cumulative datasets each cycle keeps the workbook lightweight, avoids duplicate-row append errors, and requires zero database administration. The honest trade-off: while cumulative Actual Cost curves reconstruct automatically from transaction dates, overwriting prior periods means **past-period CPI/SPI/EAC forecast snapshots are not automatically stored inside the core P0 workflow**. Teams needing month-over-month forecast trend charts can append a single summary row each month to an optional snapshot log (detailed in the Technical Reference below).
