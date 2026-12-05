@@ -1,0 +1,39 @@
+name: Bug Report / Calculation Issue
+description: Report a formula error, validation edge case, or browser demo issue.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this toolkit accurate and dependable.
+
+        **Privacy reminder:** This is a public repository. Please do not paste confidential contract values, real client/vendor names, or private email addresses. Use sample or rounded numbers instead.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which version are you using?
+      options:
+        - Free Browser Version (GitHub Pages)
+        - Downloadable Excel Toolkit (.xlsx)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Excel Version or Browser
+      placeholder: "e.g., Excel 365 on Windows / Excel 2019 / Chrome on macOS"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Briefly describe the unexpected result, validation status (`PASS`/`WARNING`/`BLOCKED`), or formula behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Sample Inputs to Reproduce (Anonymized)
+      description: Share minimal sample numbers (e.g., BAC, EV, AC, Open PO, Reporting Date) so we can reproduce and verify the fix.

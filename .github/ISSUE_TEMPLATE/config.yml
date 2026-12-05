@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Real-World Workflow Questions & Feature Ideas
+    url: https://github.com/HyVoid/EPC-Project-Controls-Financial-Forecasting/discussions
+    about: Ask about EPC forecasting methodology, WBS-CBS setup, or suggest practical improvements in Discussions.
+  - name: Excel Toolkit Support & Full Version
+    url: https://theseusworkshop.com/l/luakp
+    about: View the downloadable Excel workbook package and documentation on Theseus Workshop.
