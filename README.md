@@ -407,7 +407,23 @@ This toolkit is **Made by Theseus Workshop** — a curated workshop guided by a 
 Across construction and project controls, inventory and supply chain, finance and cash flow, pricing and costing, and operational planning, we turn multi-variable domain methods into lightweight, transparent tools that working teams can actually put to use.
 
 * 🧭 **Explore more practical tools:** [Theseus Workshop](https://theseusworkshop.com) | [More GitHub Repositories](https://github.com/HyVoid)
-* 💬 **Questions, real-world edge cases, or bug reports:** Open a thread in **GitHub Discussions** or **Issues**. Real project feedback directly shapes ongoing fixes and documentation updates. *(Please avoid posting confidential contract figures, client names, or private contact information in public threads.)*
+
+## Ongoing Support, Bug Fixes & Product Updates
+
+As a flagship **Theseus Workshop** product, this workbook is actively maintained and continuously refined based on real-world user feedback. Use the channels below so we can resolve issues quickly and keep your workflow running smoothly:
+
+- **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/EPC-Project-Controls-Financial-Forecasting/issues/new?template=bug_report.yml). Include the affected workflow, Excel version/OS, and steps to reproduce.
+- **Ask a usage question:** [Theseus Workshop Community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Follow product announcements & updates:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+### Privacy & Safe Examples
+
+Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
+
+Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
+
+For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
 
 ## License
 
