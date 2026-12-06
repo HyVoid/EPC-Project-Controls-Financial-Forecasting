@@ -260,7 +260,6 @@ Practical tools work best when responsibilities are clearly divided between form
 ### Software Compatibility & Release Scope
 
 * **Excel Compatibility:** Recommended on **Microsoft Excel 365** or **Excel 2021+**. Core formulas are engineered for **Excel 2019+** compatibility (`SUMIFS`, `COUNTIFS`, `INDEX/MATCH`; avoids `XLOOKUP`, `FILTER`, `LET`, volatile functions, and VBA macros).
-* **Google Sheets Note:** Because the workbook relies on structured Excel Tables, worksheet protection rules, and PivotTable slicers, **Microsoft Excel is strongly recommended** for full dashboard interactivity and sheet protection.
 * **Core P0 vs. Optional Extensions:** The core workbook focuses on reconciled EVM, three-scenario EAC/ETC, commitment coverage, profit/margin forecasting, and executive exception reporting. Time-phased cash flow assumptions, variation registers, risk/contingency logs, FX exposure modules, Power Query folder refresh, and historical snapshot tables are documented below as clean optional extensions (and require dedicated source schedules — EAC is never substituted for a payment schedule).
 
 ---
