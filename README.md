@@ -1,36 +1,103 @@
-# EPC Project Controls & Financial Forecasting Toolkit
-<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/04841f82-d099-427f-bb04-954ccde3633d" />
+# EPC Project Controls & Financial Forecasting Toolkit (Excel EVM, EAC/ETC & Commitment Control)
+
+<img width="1920" height="890" alt="EPC Project Controls and Financial Forecasting Dashboard Preview" src="https://github.com/user-attachments/assets/04841f82-d099-427f-bb04-954ccde3633d" />
 
 [![Made by Theseus Workshop](https://img.shields.io/badge/Made%20by-Theseus%20Workshop-1F4E78)](https://theseusworkshop.com)
-[![Apache License 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel%20(No%20VBA)-217346)
+[![Apache License 2.0](https://img.shields.io/badge/Repo%20License-Apache%202.0-blue.svg)](LICENSE)
+![Format](https://img.shields.io/badge/Format-Excel%20(.xlsx%2C%20No%20VBA)%20%2B%20Browser%20Trial-217346)
 ![Category](https://img.shields.io/badge/Category-Construction%20%26%20Project%20Controls-2251FF)
 ![Method](https://img.shields.io/badge/Model-EVM%20%2B%20EAC%2FETC%20%2B%20Commitments-success)
 
-**An independent EPC project financial performance and forecasting tool — built to answer one commercial question before handover: based on today's physical progress, actual costs, and open procurement commitments, what will this project actually cost, and how much profit will remain?**
+**An Excel-based EPC project controls and financial forecasting workbook for fixed-price and lump-sum contractors — built to answer one commercial question before handover: based on verified physical progress, actual expenditure, accruals, and open procurement commitments, what will this project actually cost, and how much gross margin will remain?**
 
-> **Two ways to use this framework:**
+Designed for EPC Project Managers, Project Controls Engineers, and Commercial Leads, the workbook reconciles multi-source accounting, procurement, and site progress exports into a dual-dimension $\text{WBS} \times \text{CBS}$ Earned Value Management (EVM) engine, three Estimate at Completion (EAC) scenarios, commitment-aware Estimate to Complete (ETC) tracking, and an 11-check data-governance gate — all in native Microsoft Excel with zero VBA macros.
+
+> **Try the workflow:** 🌐 **[Open the Interactive Browser Trial Experience](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** — Explore a representative EPC forecasting workflow in your browser to see how physical progress, actuals, and open commitments affect EAC and final margin. This browser trial demonstrates the problem-solving process; it does not include the full 9-sheet analysis, custom WBS-CBS reconciliation, or automated governance checks of the Excel workbook.
 >
-> - 🌐 **[Open the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** — A complete, immediately usable browser tool to test EPC forecasting scenarios and explore how cost, schedule, and commitments interact. No signup. No installation.
-> - 📥 **[Get the Downloadable Excel Toolkit](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_hero)** — Built for ongoing weekly or monthly EPC reporting, offline project files, custom WBS-CBS cost structures, 11 automated validation checks, and printable management summaries. Includes a 30-day, no-questions-asked money-back guarantee.
+> **Use the Excel workbook:** 📥 **[Get the Downloadable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_hero)** — Built for ongoing weekly or monthly EPC reporting, local offline project files, custom $\text{WBS} \times \text{CBS}$ cost structures, 11 automated validation checks (`PASS` / `WARNING` / `BLOCKED`), and printable 16:9 executive summaries. Includes a 30-day, no-questions-asked money-back guarantee.
 
 ---
 
-## Why "Under Budget" in Accounting Often Hides an EPC Cost Overrun
+## Browser Trial Experience vs. Excel Toolkit at a Glance
 
-Fixed-price and lump-sum EPC projects rarely lose financial control because teams lack spreadsheets. They lose control because accounting ledgers, procurement logs, and site progress updates each describe a different slice of the job — without reconciling them into one commercial forecast.
+This product is delivered as one complete Excel workbook (**EPC Project Controls & Financial Forecasting Toolkit**, `.xlsx`) paired with a free **Interactive Browser Trial Experience** hosted on GitHub Pages. The browser trial lets you test the core EPC forecasting logic on a guided scenario before adopting the workbook; the Excel Toolkit contains the full multi-sheet calculation engine, data-governance rules, and reusable monthly reporting system.
 
-Consider a fixed-price EPC contract with a **USD 10,000,000** contract value and an **USD 8,500,000** approved project budget (BAC).
+| Capability / Component | 🌐 Browser Trial Experience | 📥 Downloadable Excel Toolkit (`.xlsx`) |
+|---|:---:|:---:|
+| **Role & Best For** | Experiencing a representative EPC forecasting workflow and testing cost/schedule interactions | Running full weekly or monthly EPC project controls, offline reporting archives, and management reviews |
+| **Access & Format** | Instant in browser (no signup or installation) | Native Microsoft Excel workbook (`.xlsx`), runs locally offline with zero VBA macros |
+| **Save & Reuse Work** | Session-based scenario exploration only | Permanent local project files reused across reporting cycles with static PDF archiving |
+| **WBS & CBS Cost Structure** | Guided, fixed representative structure | Full 9-sheet architecture supporting custom WBS hierarchy, CBS categories, and many-to-many $\text{WBS} \times \text{CBS}$ mapping |
+| **EVM & Three-Scenario EAC/ETC Engine** | Simplified interactive demonstration of core logic | Complete leaf-node WBS EVM, WBS-CBS matrix reconciliation, and Budget-based / $\text{CPI}$ / $\text{CPI} \times \text{SPI}$ forecasting |
+| **Commitment-Aware CBS Allocation** | Representative illustration | Full separation of verified vs. pending-verification POs (FX/unmapped isolation) and commitment-aware ETC allocation |
+| **Data-Quality Governance Gate** | Basic guided input checks | All 11 automated validation checks (`CHK-01` to `CHK-11`) with `PASS` / `WARNING` / `BLOCKED` dashboard suppression |
+| **Executive Dashboard & Slicers** | Basic browser output summary | Single-page 16:9 Executive Dashboard with S-Curve, WBS CPI-vs-SPI Matrix, interactive WBS/CBS slicers, and exception tracking |
+| **Bundled Package** | Online walkthrough demo | Populated Solar + BESS Demo Workbook + Clean Blank Master + User Guide & Data Dictionary |
+| **Commercial & Access Terms** | Free online trial experience | One-time purchase via Theseus Workshop (includes 30-day, no-questions-asked money-back guarantee) |
 
-Midway through execution, the accounting ledger shows **USD 5,000,000** in posted expenditure. Looking only at budget versus spend, **USD 3,500,000** appears unspent and the project looks financially comfortable.
+- 🌐 **Try the representative workflow:** [Launch the Interactive Browser Trial](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)
+- 📥 **Get the complete analysis tool:** [Download the Excel Toolkit on Theseus Workshop](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_compare)
 
-Yet that ledger balance cannot answer three questions that actually decide final profitability:
+---
 
-1. **How much verified physical work was earned for that USD 5,000,000?** If site completion lags behind expenditure, margin is already being eroded.
-2. **How much cost is already committed under open purchase orders and subcontracts?** Procurement obligations rarely appear in posted accounting actuals until invoices arrive weeks or months later.
-3. **If current execution efficiency holds, what will the remaining scope realistically cost?**
+## What It Helps You Track
 
-Once physical progress, accruals, and open commitments are reconciled together, that same "healthy" project may already be tracking toward a **USD 9,000,000** Estimate at Completion (EAC):
+Fixed-price EPC margins rarely erode from a single obvious line item. They erode in the gaps between accounting actuals, uninvoiced site accruals, open purchase orders, and lagging physical completion. The table below maps the core commercial questions this workbook is built to resolve (the browser trial previews selected forecasting mechanics, while the Excel Toolkit runs the complete multi-sheet reconciliation):
+
+| Commercial Question / Project Control Problem | What the Excel Workbook Handles | Output or Decision Supported |
+|---|---|---|
+| **Is the project genuinely under budget, or just under-earned?** | Separates verified physical progress (`tbl_Progress`) from cash outflow (`tbl_Actuals`) to compute native WBS Planned Value ($\text{PV}$), Earned Value ($\text{EV}$), Actual Cost ($\text{AC}$), $\text{CPI}$, and $\text{SPI}$. | Exposes early cost overruns and schedule drag hidden behind low ledger spend. |
+| **What will the project actually cost at completion?** | Runs three transparent Estimate at Completion (EAC) formulas side by side (Budget-based, $\text{CPI}$-based, and $\text{CPI} \times \text{SPI}$ composite) with explicit zero-EV and boundary guards. | Gives leadership a defensible final-cost range and Variance at Completion ($\text{VAC}$) instead of a static remaining-budget assumption. |
+| **How much remaining cost is already locked in under open POs and subcontracts?** | Reconciles open commitments (`tbl_Commitments`) against modeled $\text{ETC}$ without double-counting, isolating verified coverage from foreign-currency or unmapped POs pending verification. | Clarifies true **Uncommitted ETC** exposure and flags procurement records requiring commercial cleanup. |
+| **Which work package (WBS) or cost type (CBS) is driving margin erosion?** | Maintains a validated many-to-many $\text{WBS} \times \text{CBS}$ matrix with commitment-aware ETC allocation and zero-difference three-layer reconciliation. | Lets managers slice by equipment, installation, labor, or subcontracting without changing total project EAC or profit. |
+| **How much gross profit and margin will survive handover?** | Connects contract value, approved BAC, active EAC scenario, and reconciled cost exposure directly to the Executive Dashboard. | Tracks baseline vs. forecast gross profit and margin percentage before closeout. |
+| **Can leadership trust the numbers before the monthly review?** | Executes 11 automated validation checks (`CHK-01` to `CHK-11`) for duplicate IDs, unmapped codes, invalid progress, currency mismatches, and row-capacity limits. | Switches the dashboard to `BLOCKED` and suppresses formal profit/EAC KPIs whenever critical input errors exist. |
+
+---
+
+## Quick Start Workflow
+
+Because structured Excel Tables (`Ctrl + T`), auto-matching lookups, and validation checks are pre-wired into protected calculation layers, you do not need to rebuild formulas or drag fill handles down row by row each month.
+
+> **Note on the Browser Trial vs. Excel Workflow:** Visitors can preview how physical progress, accruals, and open commitments shift EAC and margin inside the [Interactive Browser Trial](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/). The four-step monthly reporting workflow below requires the downloadable **Excel Toolkit (`.xlsx`)**.
+
+### Step 1 — Configure Project Controls & Master Structure Once (`01_CONTROL_PANEL` & `02_PROJECT_STRUCTURE`)
+
+- Enter your contract value, project currency, reporting cutoff date, approved baseline version, active EAC forecasting model (`Budget-based`, `CPI`, or `CPI*SPI`), and CPI/SPI warning thresholds on `01_CONTROL_PANEL`.
+- Define your WBS hierarchy (`tbl_WBS`), CBS cost categories (`tbl_CBS`), and many-to-many $\text{WBS} \times \text{CBS}$ budget allocation percentages (`tbl_WBS_CBS_Map`) on `02_PROJECT_STRUCTURE`. These rules govern every future reporting cutoff automatically.
+
+### Step 2 — Paste Latest Cumulative Exports into Input Tables (`Sheets 03–06`)
+
+- Clear only the light-blue editable input columns in **Budget Baseline (`03`)**, **Actual Cost (`04`)**, **Open Commitments (`05`)**, and **Progress & Schedule (`06`)**.
+- Paste your latest cumulative ERP, accounting, procurement, and site progress exports using **Paste Values** (`Ctrl + Shift + V` or `Alt + E + S + V`).
+- Structured Excel Tables expand automatically to keep helper checks and cross-sheet references synchronized without manual formula dragging.
+
+### Step 3 — Refresh & Pass the 11-Check Governance Gate (`Ctrl + Alt + F5`)
+
+- Press **`Ctrl + Alt + F5`** to recalculate the EVM engine (`07_EVM_ENGINE`), three-scenario forecast engine (`08_FORECAST_ENGINE`), and dashboard slicers.
+- Check the global status banner on `01_CONTROL_PANEL` to confirm **`PASS`**. If a duplicate transaction ID, unmapped WBS/CBS code, foreign-currency PO mismatch, or out-of-range progress percentage enters from a source export, the 11 automated checks flag the exact exception before the meeting starts.
+
+### Step 4 — Review Decision Priorities & Export the Monthly Report (`09_EXECUTIVE_DASHBOARD`)
+
+- Open the single-page 16:9 **Executive Dashboard** to review reconciled **BAC vs. EAC, Remaining ETC, Verified vs. Pending PO Coverage, S-Curve, WBS CPI-vs-SPI Performance Matrix, and Forecast Gross Margin**.
+- Use the interactive **WBS and CBS slicers** to isolate which work package or cost category is driving an overrun, then export a clean static PDF report for leadership archives.
+
+> **Why cumulative replacement — and what is the trade-off?**
+> Replacing full cumulative datasets each cycle keeps the workbook lightweight, prevents duplicate-row append errors, and requires zero database administration. The explicit trade-off: while cumulative Actual Cost curves reconstruct automatically from transaction dates, overwriting prior periods means **past-period CPI/SPI/EAC forecast snapshots are not automatically stored inside the core P0 workflow**. Teams needing month-over-month forecast trend charts can log one summary row per cycle into an optional snapshot table (documented under Technical Details).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind EPC Cost Forecasting (and 4 Structural Blind Spots)
+
+> **An accounting ledger records what has already been paid or posted; a project-control forecast estimates what the completed contract will ultimately cost before handover.**
+
+Fixed-price and lump-sum EPC contracts rarely lose commercial control because project teams lack spreadsheets. They lose control because accounting ledgers, procurement logs, and site progress updates each report a different slice of reality without reconciling them into one commercial forecast.
+
+Consider a fixed-price EPC contract with a **USD 10,000,000** contract value and an **USD 8,500,000** approved project budget (BAC). Midway through execution, the accounting ledger shows **USD 5,000,000** in posted expenditure. Comparing budget against spend alone leaves **USD 3,500,000** seemingly unspent — suggesting the job is comfortable. Yet that ledger balance cannot answer how much verified physical work was earned, how much cost is already locked under open purchase orders, or what the remaining scope will cost at current execution efficiency.
+
+Once physical progress, accruals, and open commitments are reconciled together, that same "under-budget" project may already be tracking toward a **USD 9,000,000** Estimate at Completion (EAC):
 
 | Financial Indicator | Accounting Ledger View | Reconciled Project-Control View |
 |---|---:|---:|
@@ -41,66 +108,48 @@ Once physical progress, accruals, and open commitments are reconciled together, 
 | Forecast Cost Variance (VAC) | Not visible | **-USD 500,000 overrun** |
 | Forecast Gross Profit & Margin | Assumed USD 1,500,000 (15.0%) | **USD 1,000,000 (10.0%)** |
 
-The distinction is practical: **an accounting report records what has already been spent; a project-control forecast estimates what the job will ultimately cost before closeout.**
+This architecture was distilled from the monthly control workflows required of **Senior Project Controls Specialists** managing fixed-price utility-scale Solar PV and Battery Energy Storage (BESS) EPC contracts — bringing enterprise-style reconciliation discipline into a transparent Excel layer for teams operating without a dedicated controls software rollout.
 
----
+Even practitioners familiar with EVM formulas regularly run into four structural blind spots during month-end closeout:
 
-## Design Origin: Turning Senior Project Controls Logic into a Practical Layer
+#### Blind Spot 1 — Reading Budget Consumption as Physical Progress ("Spend-as-Progress")
 
-This toolkit was not designed as a generic project tracking template. Its architecture was distilled from the core monthly control workflows required of **Senior Project Controls Specialists** managing fixed-price utility-scale Solar PV and Battery Energy Storage (BESS) EPC contracts — environments where scope, schedule, procurement commitments, accruals, and financial forecasting must reconcile under tight commercial margins.
-
-In large multinational EPC organizations, dedicated controls teams maintain this reconciliation layer across enterprise platforms. Mid-sized contractors, independent project managers, and commercial teams face the exact same margin dynamics on fixed-price jobs — just without a dedicated controls department or enterprise software rollout.
-
-Rather than adding unnecessary complexity, the workbook focuses on the **three capabilities that actually protect forecast credibility**:
-
-1. **Dual-Dimension $\text{WBS} \times \text{CBS}$ Cost Reconciliation:** Keeps work packages (WBS) responsible for physical progress and earned value, while cost categories (CBS) track equipment, installation, labor, and subcontract structure — linked through a validated many-to-many matrix.
-2. **EVM-Driven EAC & ETC Forecasting:** Converts verified execution performance into transparent final-cost scenarios rather than relying on static remaining-budget assumptions.
-3. **Hard Data-Quality Governance (`BLOCKED` Gate):** Checks incoming exports for duplicates, unmapped codes, invalid progress, and currency mismatches *before* displaying formal profit figures — because an authoritative-looking dashboard built on corrupted inputs is worse than no dashboard at all.
-
----
-
-## Four Structural Blind Spots in EPC Cost Forecasting
-
-Even practitioners who understand Earned Value Management (EVM) formulas on paper regularly hit structural traps when reconciling multi-source exports at month-end.
-
-### Blind Spot 1 — Reading Budget Consumption as Physical Progress
-
-* **The common assumption:** Half the budget is spent, so the job is roughly halfway done and tracking safely.
-* **What happens on site:** Equipment deposits, mobilization milestones, or front-loaded subcontractor invoices often consume cash much faster than verified physical completion.
-* **Numerical check:** Suppose a work package has $\text{BAC} = 1{,}000{,}000$, Planned Value ($\text{PV}$) $= 600{,}000$, Earned Value ($\text{EV}$) $= 400{,}000$, and Actual Cost ($\text{AC}$) $= 500{,}000$:
+- **What happens in practice:** Equipment deposits, mobilization milestones, or front-loaded subcontractor invoices consume cash faster (or slower) than verified physical installation on site.
+- **Why the common approach fails:** Treating 50% budget spent as 50% physical completion conflates cash flow with earned scope.
+- **Illustrative numerical check:** Suppose a work package has $\text{BAC} = 1{,}000{,}000$, Planned Value ($\text{PV}$) $= 600{,}000$, Earned Value ($\text{EV}$) $= 400{,}000$, and Actual Cost ($\text{AC}$) $= 500{,}000$:
   $$\text{CPI} = \frac{400{,}000}{500{,}000} = 0.80, \qquad \text{SPI} = \frac{400{,}000}{600{,}000} = 0.67$$
-* **Why it matters:** Paying for 50% of the budget while completing 40% of the physical scope against a 60% schedule plan signals both cost inefficiency and schedule drag. Physical progress must always be measured independently of expenditure.
+- **The consequence:** Spending 50% of budget to earn 40% of scope against a 60% baseline plan masks simultaneous cost erosion and schedule drag until late in construction.
+- **How this workbook addresses it:** Physical progress is captured strictly in `06_PROGRESS_SCHEDULE` independent of accounting actuals, calculating native WBS Earned Value directly at the leaf level.
 
-### Blind Spot 2 — Merging WBS and CBS, or Averaging Work-Package CPIs
+#### Blind Spot 2 — Flat WBS/CBS Lists and Unweighted CPI Averages ("Flat Average Distortion")
 
-* **The common assumption:** Treat WBS and CBS as one flat list, or take the simple average of individual work-package CPIs to summarize overall project health.
-* **Why it distorts reality:** Work packages carry vastly different financial weights, and one WBS package often spans multiple CBS categories (equipment, installation, labor).
-* **Numerical check:**
+- **What happens in practice:** Teams collapse WBS work packages and CBS cost types into one flat list, or take a simple arithmetic average of package CPIs to summarize project health.
+- **Why the common approach fails:** Work packages carry vastly different monetary weights, and one WBS package typically spans multiple CBS categories (equipment, civil, electrical, subcontracting).
+- **Illustrative numerical check:**
 
 | Work Package | Earned Value (EV) | Actual Cost (AC) | Package CPI |
 |---|---:|---:|---:|
 | WBS A (Major Equipment & Install) | USD 900,000 | USD 1,000,000 | 0.90 |
 | WBS B (Minor Site Prep) | USD 10,000 | USD 5,000 | 2.00 |
 
-  * Arithmetic average of package CPIs: $(0.90 + 2.00) / 2 = 1.45$ *(misleadingly optimistic)*
-  * Aggregated project CPI from monetary totals:
+  - Arithmetic average of package CPIs: $(0.90 + 2.00) / 2 = 1.45$ *(misleadingly optimistic)*
+  - Aggregated project CPI from monetary totals:
     $$\text{Project CPI} = \frac{900{,}000 + 10{,}000}{1{,}000{,}000 + 5{,}000} = \frac{910{,}000}{1{,}005{,}000} \approx 0.905$$
-* **Why it matters:** A small favorable package can easily mask a serious overrun in a core package unless indices are computed strictly from aggregated monetary totals.
+- **The consequence:** A small favorable package hides a material overrun in a major equipment or installation package.
+- **How this workbook addresses it:** Computes all project- and category-level indices exclusively from aggregated monetary totals across validated WBS leaf nodes and a separate many-to-many $\text{WBS} \times \text{CBS}$ mapping matrix.
 
-### Blind Spot 3 — Double-Counting Actuals, Accruals, Open Commitments, and ETC
+#### Blind Spot 3 — Double-Counting Actuals, Accruals, Open Commitments, and ETC ("Overlapping Buckets")
 
-* **The common assumption:** Add posted actuals, period-end accruals, open purchase orders, and estimated remaining cost together to get total forecast cost.
-* **What breaks in practice:** These four numbers represent overlapping cost states, not four independent buckets. Simply summing $\text{AC} + \text{Accrual} + \text{Commitment} + \text{ETC}$ inflates the forecast through double counting.
-* **The structured rule:**
-  * Eligible accruals enter EVM Actual Cost ($\text{AC}$) only when enabled — and previously accrued items that have now been invoiced must be reversed out of the current accrual export.
-  * $\text{EAC}$ is calculated independently as the total forecast cost, with $\text{ETC} = \max(0, \text{EAC} - \text{AC})$.
-  * Verified open commitments are reconciled *against* $\text{ETC}$ to isolate **Uncommitted ETC** ($\max(0, \text{ETC} - \text{Eligible Open Commitments})$) — never added again on top of $\text{EAC}$.
+- **What happens in practice:** Cost controllers pull posted actuals, period-end accruals, open PO logs, and remaining estimates into one sheet and sum them to estimate final cost.
+- **Why the common approach fails:** Those four figures represent overlapping cost states rather than mutually exclusive buckets. Summing $\text{AC} + \text{Accrual} + \text{Commitment} + \text{ETC}$ inflates the forecast through double counting.
+- **The consequence:** Forecasts swing wildly month to month, causing leadership to distrust cost reports and ignore real overrun signals.
+- **How this workbook addresses it:** Eligible net accruals enter $\text{AC}$ only when enabled (with invoiced prior accruals excluded); $\text{EAC}$ is modeled as total final cost with $\text{ETC} = \max(0, \text{EAC} - \text{AC})$; verified open commitments reconcile *against* $\text{ETC}$ to isolate **Uncommitted ETC** ($\max(0, \text{ETC} - \text{Eligible Open Commitments})$) and are never added again on top of $\text{EAC}$.
 
-### Blind Spot 4 — Assuming Zero Remaining Budget Means Zero Remaining Cost
+#### Blind Spot 4 — Assuming Zero Remaining Budget Means Zero Remaining Cost ("Exhausted-Budget Blindness")
 
-* **The common assumption:** Split a work package's remaining forecast cost ($\text{ETC}$) across cost categories (CBS) strictly in proportion to each category's remaining budget.
-* **What breaks in practice:** A cost category that has already exceeded its approved budget often still carries valid open purchase orders. A remaining-budget split assigns it zero future cost and hides incoming invoices.
-* **Numerical check:** Consider one WBS with two cost categories and a total modeled remaining cost $\text{ETC}_{\text{WBS}} = 100{,}000$:
+- **What happens in practice:** When breaking down a work package's modeled remaining cost ($\text{ETC}$) across CBS categories, spreadsheets often allocate $\text{ETC}$ strictly in proportion to each category's remaining budget.
+- **Why the common approach fails:** A CBS category that has already exceeded its approved budget frequently still holds valid open purchase orders.
+- **Illustrative numerical check:** Consider one WBS with two cost categories and total modeled remaining cost $\text{ETC}_{\text{WBS}} = 100{,}000$:
 
 | Metric | CBS A (Over Budget) | CBS B (Under Budget) |
 |---|---:|---:|
@@ -109,169 +158,123 @@ Even practitioners who understand Earned Value Management (EVM) formulas on pape
 | Eligible Open Commitments | USD 50,000 | USD 20,000 |
 | Remaining Budget ($\max(0, \text{BAC} - \text{AC})$) | USD 0 | USD 40,000 |
 
-  * Using a **Commitment-Aware Allocation Base** ($\text{Alloc\_Base} = \max(\text{Rem\_Budget}, \text{Eligible\_Open\_Comm})$):
+  - Remaining-budget allocation assigns **USD 0** future cost to CBS A despite its USD 50,000 open PO.
+  - Using a **Commitment-Aware Allocation Base** ($\text{Alloc\_Base} = \max(\text{Rem\_Budget}, \text{Eligible\_Open\_Comm})$):
     $$\text{CBS A Base} = 50{,}000, \qquad \text{CBS B Base} = 40{,}000, \qquad \text{Total Base} = 90{,}000$$
-    $$\text{CBS A ETC} = 100{,}000 \times \frac{50{,}000}{90{,}000} = 55{,}555.56, \qquad \text{CBS B ETC} = 100{,}000 \times \frac{40{,}000}{90{,}000} = 44{,}444.44$$
-* **Why it matters:** CBS A's USD 50,000 procurement obligation stays visible in the cost forecast, while total CBS ETC still reconciles to the penny with the USD 100,000 WBS forecast.
+    $$\text{CBS A ETC} = 100{,}000 \times \frac{50{,}000}{90{,}000} \approx 55{,}555.56, \qquad \text{CBS B ETC} = 100{,}000 \times \frac{40{,}000}{90{,}000} \approx 44{,}444.44$$
+- **The consequence:** Over-budget cost categories appear artificially "finished" while active PO invoices continue arriving.
+- **How this workbook addresses it:** Allocates WBS ETC across CBS lines using the commitment-aware base so active obligations remain visible while total CBS ETC still reconciles to the penny with WBS ETC.
 
 ---
 
-### Why Understanding the Formulas Is Only Half the Job
+### Why Understanding EVM Formulas Is Easy — But Applying Them Manually Breaks Down
 
-Each rule above is clear in isolation. The real friction hits at month-end when **all of these moving parts collide in one workbook**:
+Each EVM or commitment rule looks straightforward in isolation. In live month-end reporting, friction appears when multiple exports, hierarchies, and currencies must stay synchronized inside one workbook:
 
-* WBS leaf nodes must roll up without double-counting parent rows, while mapping many-to-many to CBS categories whose allocations must total 100%.
-* ERP actual exports, accrual cutoffs, open PO balances, and foreign-currency commitments arrive in separate files with different granularity.
-* One duplicate transaction ID, a 120% progress entry, or an unmapped cost code can quietly skew the final margin if no automated check catches it first.
-
-That is the practical gap this toolkit bridges: turning interlocking project-controls reasoning into a transparent, repeatable workbook where reconciliation errors are surfaced *before* numbers reach leadership.
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **WBS Hierarchy Rollups** | Parent summary rows and child leaf rows get summed together, silently doubling BAC, EV, or AC. | Aggregates project totals strictly from flagged leaf nodes (`Is_Leaf_Node = "Yes"`). |
+| **Many-to-Many $\text{WBS} \times \text{CBS}$ Splits** | Allocation percentages drift above or below 100% after scope updates, causing WBS totals and CBS totals to disagree. | Enforces 100% allocation validation (`CHK-11`) and three-layer zero-difference reconciliation (`CHK-05`). |
+| **Actuals, Accruals & Open POs** | Uninvoiced accruals and open POs overlap with posted ERP actuals, inflating EAC or hiding uncommitted exposure. | Separates posted actuals/accruals in `AC`, derives `ETC` from `EAC`, and nets only verified open POs against `ETC`. |
+| **Foreign-Currency & Unmapped POs** | Unconverted FX purchase orders or typos in cost codes quietly distort project-currency totals or falsely reduce uncommitted ETC. | Isolates currency-mismatched and unmapped POs into `Pending_Verify_Comm` via `CHK-08` and `CHK-09` so they never corrupt verified coverage. |
+| **Zero-EV & Early-Stage Work Packages** | Unstarted packages (`EV = 0`) trigger `#DIV/0!` errors across CPI/SPI formulas, breaking downstream summary cards and charts. | Built-in `IF` / `IFERROR` fallback guards and index capping protect all three EAC models from broken formulas. |
+| **Month-End Export Drift & Truncation** | Pasting longer ERP exports leaves helper formulas un-copied or silently drops rows beyond a fixed formula range. | Uses structured Excel Tables (`Ctrl + T`) for inputs and `CHK-11` row-capacity governance so active rows are never silently truncated. |
 
 ---
 
-## The Methodology: Five Connected Control Pillars
+### Everyday DIY Spreadsheets vs. This Workbook
 
-1. **Native WBS Earned Value Management (EVM):** Measures physical completion independently of cash outflow at the WBS leaf level to calculate PV, EV, AC, CV, SV, CPI, SPI, and TCPI. By default, CBS earned value is transparently derived from approved WBS-CBS budget allocations (with an optional mode for independent CBS physical progress when measured data exists).
-2. **Three-Scenario EAC Forecasting:** Evaluates three transparent Estimate at Completion models side by side so leadership can test assumptions instead of relying on one opaque number:
-   * **Budget-based:** $\text{EAC} = \text{AC} + \max(0, \text{BAC} - \text{EV})$ *(remaining scope finishes at original budgeted efficiency)*
-   * **CPI-based:** $\text{EAC} = \text{AC} + \frac{\max(0, \text{BAC} - \text{EV})}{\text{CPI}}$ *(current cost efficiency continues)*
-   * **$\text{CPI} \times \text{SPI}$ Composite:** $\text{EAC} = \text{AC} + \frac{\max(0, \text{BAC} - \text{EV})}{\text{CPI} \times \text{SPI}}$ *(sensitivity assumption reflecting combined cost and schedule pressure — should be evaluated against contract realities rather than treated as an automatic law)*
-3. **Commitment-Aware Cost Reconciliation:** Separates verified open commitments (matching project currency and mapped WBS-CBS scope) from pending-verification items so unverified foreign-currency or unmapped POs never falsely reduce uncommitted ETC.
-4. **Three-Layer $\text{WBS} \times \text{CBS}$ Reconciliation:** Enforces zero-difference reconciliation across WBS totals, the $\text{WBS} \times \text{CBS}$ matrix, and CBS totals — ensuring that drilling down by equipment, labor, or subcontracting never changes overall project figures.
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+|---|---|---|
+| **Monthly data refresh** | Copying formulas down, relinking tabs, and reconciling broken references after every ERP and PO export. | Cumulative Paste Values into blue table columns (`Sheets 03–06`) followed by a single `Ctrl + Alt + F5` refresh. |
+| **Testing forecast assumptions** | Maintaining one hard-coded "best guess" final cost column or duplicating files to test schedule-pressure scenarios. | Calculates Budget-based, $\text{CPI}$-based, and $\text{CPI} \times \text{SPI}$ EAC models simultaneously on `08_FORECAST_ENGINE`, selectable from `01_CONTROL_PANEL`. |
+| **Catching corrupted source data** | Spotting duplicate invoices, 120% progress entries, or unmapped codes manually — often *during* the review meeting. | Runs 11 automated checks (`CHK-01` to `CHK-11`) and switches `09_EXECUTIVE_DASHBOARD` to `BLOCKED` if a critical rule fails. |
+| **Executive communication** | Assembling ad-hoc slides from multiple tabs whose WBS and CBS subtotals do not quite match. | Single-page 16:9 Executive Dashboard with reconciled KPIs, S-Curve, CPI-vs-SPI Matrix, and interactive WBS/CBS slicers ready for static PDF export. |
+
+---
+
+### Five Connected Control Pillars
+
+1. **Native WBS Earned Value Management (EVM):** Measures physical completion independently of cash outflow at the WBS leaf level to calculate $\text{PV}$, $\text{EV}$, $\text{AC}$, $\text{CV}$, $\text{SV}$, $\text{CPI}$, $\text{SPI}$, and $\text{TCPI}$. By default, CBS earned value is derived transparently from approved $\text{WBS} \times \text{CBS}$ budget allocations (with an optional mode for independent CBS physical progress when measured data exists).
+2. **Three-Scenario EAC Forecasting:** Evaluates three transparent Estimate at Completion models side by side so leadership can test assumptions rather than relying on one opaque figure:
+   - **Budget-based:** $\text{EAC} = \text{AC} + \max(0, \text{BAC} - \text{EV})$ *(remaining scope finishes at original budgeted efficiency)*
+   - **$\text{CPI}$-based:** $\text{EAC} = \text{AC} + \frac{\max(0, \text{BAC} - \text{EV})}{\text{CPI}}$ *(current cost efficiency continues)*
+   - **$\text{CPI} \times \text{SPI}$ Composite:** $\text{EAC} = \text{AC} + \frac{\max(0, \text{BAC} - \text{EV})}{\text{CPI} \times \text{SPI}}$ *(sensitivity assumption reflecting combined cost and schedule pressure — evaluated against contract realities rather than treated as an automatic law)*
+3. **Commitment-Aware Cost Reconciliation:** Separates verified open commitments (matching project currency and mapped WBS-CBS scope) from pending-verification items so unverified FX or unmapped POs never falsely reduce uncommitted ETC.
+4. **Three-Layer $\text{WBS} \times \text{CBS}$ Reconciliation:** Enforces zero-difference reconciliation across WBS totals, the $\text{WBS} \times \text{CBS}$ matrix, and CBS totals — ensuring that drilling down by equipment, labor, or subcontracting never alters overall project figures.
 5. **11-Check Governance Gate (`PASS` / `WARNING` / `BLOCKED`):** Runs 11 mandatory pre-publication checks on every refresh. If any critical check fails, the Executive Dashboard switches to `BLOCKED` and suppresses formal EAC, ETC, profit, and margin cards until the source exception is resolved.
 
 ---
 
-## Worked Example: Fixed-Price Solar + BESS EPC Project
-
-Here is how a single monthly reporting cutoff turns disconnected exports into clear commercial priorities.
+### Worked Example: Fixed-Price Solar + BESS EPC Project
 
 **Project Setup:** Fixed-price Solar + Battery Storage EPC contract | Contract Value: USD 10,000,000 | Approved BAC: USD 8,500,000 | Reporting Date: June 30, 2026 | Accruals Included: Yes.
 
-### 1. Execution Position at Cutoff
+#### 1. Execution Position at Cutoff
 
 | Metric | Value | Practical Meaning |
 |---|---:|---|
-| Planned Value (PV) | USD 5,000,000 | Scope scheduled for completion by June 30 |
-| Earned Value (EV) | USD 4,500,000 | Budgeted value of verified physical work completed |
-| Actual Cost (AC) | USD 4,500,000 | USD 4,400,000 posted actuals + USD 100,000 eligible accrual |
-| Cost Performance Index (CPI) | **1.00** | Cost efficiency is currently on budget |
-| Schedule Performance Index (SPI) | **0.90** | Physical progress is 10% behind baseline schedule |
+| Planned Value ($\text{PV}$) | USD 5,000,000 | Scope scheduled for completion by June 30 |
+| Earned Value ($\text{EV}$) | USD 4,500,000 | Budgeted value of verified physical work completed |
+| Actual Cost ($\text{AC}$) | USD 4,500,000 | USD 4,400,000 posted actuals + USD 100,000 eligible accrual |
+| Cost Performance Index ($\text{CPI}$) | **1.00** | Cost efficiency is currently on budget |
+| Schedule Performance Index ($\text{SPI}$) | **0.90** | Physical progress is 10% behind baseline schedule |
 
-### 2. Comparing the Three EAC Scenarios
+#### 2. Comparing the Three EAC Scenarios
 
-* **Budget-based EAC:** USD 8,500,000 *(assumes schedule delay causes zero cost overrun)*
-* **CPI-based EAC:** USD 8,500,000 *(assumes current 1.00 cost efficiency holds to closeout)*
-* **$\text{CPI} \times \text{SPI}$ Composite EAC:** $4{,}500{,}000 + \frac{4{,}000{,}000}{1.00 \times 0.90} \approx \text{USD } 8{,}944{,}444$ *(illustrates potential cost pressure if schedule recovery requires overtime or acceleration)*
+- **Budget-based EAC:** USD 8,500,000 *(assumes schedule delay causes zero cost overrun)*
+- **$\text{CPI}$-based EAC:** USD 8,500,000 *(assumes current $1.00$ cost efficiency holds to closeout)*
+- **$\text{CPI} \times \text{SPI}$ Composite EAC:** $4{,}500{,}000 + \frac{4{,}000{,}000}{1.00 \times 0.90} \approx \text{USD } 8{,}944{,}444$ *(illustrates potential cost pressure if schedule recovery requires overtime or acceleration)*
 
-### 3. Reconciling Open Procurement Commitments
+#### 3. Reconciling Open Procurement Commitments
 
 Suppose the procurement export lists **USD 2,750,000** in open purchase orders:
-* **USD 2,500,000** — Valid currency & mapped WBS-CBS scope *(eligible for automatic ETC coverage)*
-* **USD 150,000** — Foreign-currency mismatch *(isolated as pending verification)*
-* **USD 100,000** — Unmapped WBS-CBS code *(isolated as pending verification)*
+- **USD 2,500,000** — Valid currency & mapped WBS-CBS scope *(eligible for automatic ETC coverage)*
+- **USD 150,000** — Foreign-currency mismatch *(isolated as pending verification)*
+- **USD 100,000** — Unmapped WBS-CBS code *(isolated as pending verification)*
 
-Under the conservative **$\text{CPI} \times \text{SPI}$** view (EAC approx. USD 8,944,444):
-* **Modeled Remaining Cost (ETC):** approx. USD 4,444,444
-* **Covered by Verified Commitments:** USD 2,500,000
-* **Uncommitted ETC Exposure:** approx. USD 1,944,444 *(portion of remaining forecast not yet backed by verified POs — not added on top of EAC)*
-* **Forecast Profit & Margin:** approx. **USD 1,055,556 (10.56%)** compared against the original 15.0% baseline margin.
+Under the conservative **$\text{CPI} \times \text{SPI}$** view ($\text{EAC} \approx \text{USD } 8{,}944{,}444$):
+- **Modeled Remaining Cost ($\text{ETC}$):** $\approx \text{USD } 4{,}444{,}444$
+- **Covered by Verified Commitments:** USD 2,500,000
+- **Uncommitted ETC Exposure:** $\approx \text{USD } 1{,}944{,}444$ *(portion of remaining forecast not yet backed by verified POs — never added on top of EAC)*
+- **Forecast Profit & Margin:** $\approx$ **USD 1,055,556 (10.56%)** compared against the original 15.0% baseline margin.
 
-**Resulting Management Clarity:** Even though CPI looks clean at 1.00, the project team immediately identifies three concrete actions: (1) address the 10% schedule lag before recovery costs materialize, (2) monitor the USD 444,444 overrun sensitivity signaled by the $\text{CPI} \times \text{SPI}$ model, and (3) resolve the USD 250,000 in unverified commitments before relying on full commitment coverage.
-
----
-
-## Step-by-Step Tutorial: How to Run a Monthly EPC Cost & Profit Forecast (Without Rebuilding Formulas)
-
-The financial logic behind EPC project controls is intricate — **which is exactly why you should not have to rebuild formulas or troubleshoot broken links every month.**
-
-You do not need to be a spreadsheet engineer to walk into a month-end review with clear, defensible project forecasts. Because all auto-matching lookup rules, structured Excel Tables, and validation checks are already pre-wired behind the scenes, you do not even need to drag fill handles or double-click cells to copy formulas down. Follow these four steps to move from raw project exports to clear commercial priorities in minutes — freeing up your peak project weeks for site execution, contractor management, and protecting margin.
-
-### Step 1 — Test the Logic First, Then Set Your Reporting Rules Once (`01_CONTROL_PANEL` & `02_PROJECT_STRUCTURE`)
-
-* **Want to see how the mechanics react before touching your own files?** Open the **[Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** right now — no signup or installation — and adjust physical progress, accruals, and open purchase orders to watch how EAC and final margin respond in real time.
-* **Setting up your live project in Excel:** Enter your contract value, reporting cutoff date, approved baseline version, EAC forecasting model (`Budget-based`, `CPI`, or `CPI*SPI`), CPI/SPI warning thresholds, and WBS-CBS master mappings once. Those rules govern every future reporting cycle automatically.
-
-### Step 2 — Paste Your Latest Project Exports Directly (`Sheets 03–06` — Zero Formula Dragging)
-
-* Clear only the light-blue editable input columns in **Budget Baseline (`03`)**, **Actual Cost (`04`)**, **Open Commitments (`05`)**, and **Progress & Schedule (`06`)**.
-* Paste your latest cumulative ERP, accounting, procurement, and site progress exports using **Paste Values** (`Ctrl + Shift + V` or `Alt + E + S + V`).
-* **Auto-matching calculation rules handle the rest:** Because every input sheet uses native structured Excel Tables (`Ctrl + T`) cleanly separated from protected calculation layers, helper checks and cross-sheet lookups expand and synchronize automatically — **no double-clicking fill handles, no copying formulas down row by row, and no manually appending historical transactions.**
-
-### Step 3 — Run One-Click Refresh & Automated 11-Check Verification (`Ctrl + Alt + F5`)
-
-* Press **`Ctrl + Alt + F5`** to refresh the EVM engine, three-scenario EAC forecast engine, and dashboard slicers in one step.
-* Glance at the governance banner on `01_CONTROL_PANEL` to verify **`PASS`** status. If a duplicate transaction ID, unmapped WBS/CBS code, foreign-currency PO mismatch, or out-of-range progress entry slipped into your source export, the **11 automated validation checks** flag the exact row immediately — catching data errors before your review meeting ever starts.
-
-### Step 4 — Spot Your Decision Priorities & Reuse the Same Workbook Every Month (`09_EXECUTIVE_DASHBOARD`)
-
-* Open the single-page 16:9 **Executive Dashboard** to review your reconciled **BAC vs. EAC, Remaining ETC, Open PO Coverage, S-Curve, WBS CPI-vs-SPI Performance Matrix, and Forecast Profit Margin** at a glance.
-* Click the interactive **WBS and CBS slicers** to isolate exactly which work package or cost category (equipment, installation, labor, subcontracting) is driving an overrun, then export a clean static PDF report for leadership.
-
-> **Ready to move from a one-time scenario check to a reusable monthly workflow?**
->
-> Testing the logic in the browser shows you *why* reconciled forecasting matters. When you want that same clarity on tap for every upcoming weekly or monthly reporting cutoff — using your own local exports, custom WBS-CBS structure, and offline management archives — the downloadable Excel workbook is ready to put to work right away.
->
-> * 🌐 **[Step 1: Explore the Logic in the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** *(instant scenario sandbox — no signup)*
-> * 📥 **[Step 2: Download the Reusable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_step4)** *(paste your data, refresh, and reuse every month — zero VBA, includes populated Solar+BESS Demo + Clean Blank Master + User Guide, backed by a 30-day money-back guarantee)*
-
-> **Why cumulative replacement — and what is the trade-off?**
-> Replacing full cumulative datasets each cycle keeps the workbook lightweight, avoids duplicate-row append errors, and requires zero database administration. The honest trade-off: while cumulative Actual Cost curves reconstruct automatically from transaction dates, overwriting prior periods means **past-period CPI/SPI/EAC forecast snapshots are not automatically stored inside the core P0 workflow**. Teams needing month-over-month forecast trend charts can append a single summary row each month to an optional snapshot log (detailed in the Technical Reference below).
+**Resulting Management Clarity:** Even though $\text{CPI}$ looks clean at $1.00$, the project team immediately identifies three concrete actions: (1) address the 10% schedule lag before acceleration costs materialize, (2) monitor the USD 444,444 overrun sensitivity signaled by the $\text{CPI} \times \text{SPI}$ model, and (3) resolve the USD 250,000 in unverified commitments before relying on full commitment coverage.
 
 ---
 
-## Choosing the Right Format: Browser Version vs. Excel Toolkit
+## Who This Workbook Is Built For & Supported Scenarios
 
-Both formats apply the exact same underlying EPC forecasting methodology. Pick the one that fits what you need today:
+### Target Users & Typical Applications
 
-| Capability | 🌐 Free Browser Version | 📥 Downloadable Excel Toolkit |
-|---|---|---|
-| **Best used for** | Exploring the forecasting logic, testing assumptions, quick scenario checks | Ongoing weekly/monthly EPC reporting, offline archives, management reviews |
-| **Access & setup** | Instant in browser — no signup, no install | Native `.xlsx` workbook — works offline, zero VBA macros |
-| **WBS-CBS depth** | Guided interactive structure | Full 9-sheet workbook with custom WBS, CBS & many-to-many mapping |
-| **Data governance** | Guided input checks | All 11 automated validation checks + `PASS / WARNING / BLOCKED` gate |
-| **Audit trail & sharing** | Session-based exploration | Permanent monthly files, protected formula layers, printable 16:9 PDF dashboard |
-| **Included package** | Web application | Populated Solar+BESS Demo Workbook + Clean Blank Master + User Guide & Data Dictionary |
-| **Guarantee** | Complete free tool, available anytime | 30-day, no-questions-asked money-back guarantee |
+This workbook is designed for practitioners and teams executing **fixed-price, lump-sum, or turnkey EPC contracts** (such as Solar PV, BESS, industrial facilities, utilities, and civil/MEP packages) where cost overruns directly erode contractor margin:
 
-* 🌐 **[Launch the Free Browser Version](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)**
-* 📥 **[Get the Complete Excel Toolkit on Theseus Workshop](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_compare)**
+- **EPC Project Managers & Project Directors** who need one reconciled commercial view of cost, progress, open commitments, and expected final profit before monthly reviews.
+- **Project Controls & Cost Engineers** consolidating disconnected ERP accounting, procurement, and site progress exports into auditable EVM and EAC reports.
+- **Commercial & Finance Leads** monitoring contract margin erosion, verified vs. unverified commitments, and remaining uncommitted cost exposure.
+- **Small and Mid-Sized EPC Contractors** seeking structured, audit-ready financial forecasting in Microsoft Excel without the cost or implementation overhead of an enterprise controls suite.
 
----
+### Honest Scope & Three-Tier Capability Boundaries
 
-## Who This Toolkit Is Built For
-
-This framework is built for practitioners and teams managing fixed-price or lump-sum EPC execution where cost overruns directly affect margin:
-
-* **EPC Project Managers & Project Directors** who need one reconciled commercial view of cost, progress, open commitments, and expected final profit before monthly reviews.
-* **Project Controls & Cost Engineers** consolidating disconnected accounting, procurement, and site progress exports into auditable EVM and EAC reports.
-* **Commercial & Finance Leads** monitoring contract margin erosion, verified vs. unverified commitments, and remaining cost exposure.
-* **Small and Mid-Sized EPC Contractors** seeking structured, audit-ready financial forecasting in Microsoft Excel without the cost or implementation overhead of an enterprise controls suite.
-
----
-
-## Honest Scope & Three-Tier Capability Boundaries
-
-Practical tools work best when responsibilities are clearly divided between formulas, project leadership, and enterprise systems:
-
-* **✅ What This Toolkit Handles (In Scope — Core P0):** Standardized cumulative data consolidation, WBS-CBS mapping checks, non-overlapping reconciliation of actuals/accruals/commitments, native WBS EVM, three-scenario EAC/ETC forecasting, commitment-aware CBS allocation, 11-check validation governance, and single-page executive reporting.
-* **⚠️ What Requires Your Project & Commercial Judgment (Shared Responsibility):** Defining formal WBS/CBS coding standards, measuring physical progress accurately on site, confirming accrual cutoffs and revenue recognition rules, validating foreign-currency or unmapped POs, selecting the appropriate EAC assumption, approving contract variations, and driving field corrective actions.
-* **❌ What It Is Not Built to Replace (Out of Scope):** This toolkit acts as an independent decision-support consolidation layer — it does not replace Primavera P6 critical-path scheduling, enterprise ERP/accounting databases, multi-user real-time approval workflows, certified quantity surveying, formal financial audits, or legal/contractual claims sign-off.
+- **✅ What This Workbook Handles (In Scope — Core P0):** Standardized cumulative data consolidation, WBS-CBS mapping checks, non-overlapping reconciliation of actuals/accruals/commitments, native WBS EVM, three-scenario EAC/ETC forecasting, commitment-aware CBS allocation, 11-check validation governance, and single-page executive reporting.
+- **⚠️ What Requires Your Project & Commercial Judgment (Shared Responsibility):** Defining formal WBS/CBS coding standards, measuring physical progress accurately on site, confirming accrual cutoffs and revenue recognition rules, validating foreign-currency or unmapped POs, selecting the appropriate EAC assumption, approving contract variations, and driving field corrective actions.
+- **❌ What It Is Not Built to Replace (Out of Scope):** This workbook acts as an independent decision-support consolidation layer — it does not replace Primavera P6 critical-path scheduling, enterprise ERP/accounting databases, multi-user real-time approval workflows, certified quantity surveying, formal financial audits, or legal/contractual claims sign-off.
 
 ### Software Compatibility & Release Scope
 
-* **Excel Compatibility:** Recommended on **Microsoft Excel 365** or **Excel 2021+**. Core formulas are engineered for **Excel 2019+** compatibility (`SUMIFS`, `COUNTIFS`, `INDEX/MATCH`; avoids `XLOOKUP`, `FILTER`, `LET`, volatile functions, and VBA macros).
-* **Core P0 vs. Optional Extensions:** The core workbook focuses on reconciled EVM, three-scenario EAC/ETC, commitment coverage, profit/margin forecasting, and executive exception reporting. Time-phased cash flow assumptions, variation registers, risk/contingency logs, FX exposure modules, Power Query folder refresh, and historical snapshot tables are documented below as clean optional extensions (and require dedicated source schedules — EAC is never substituted for a payment schedule).
+- **Excel Compatibility:** Recommended on **Microsoft Excel 365** or **Excel 2021+**. Core formulas are engineered for **Excel 2019+** compatibility (`SUMIFS`, `COUNTIFS`, `INDEX/MATCH`; avoids `XLOOKUP`, `FILTER`, `LET`, volatile functions, and VBA macros).
+- **Core P0 vs. Optional Extensions:** The core workbook focuses on reconciled EVM, three-scenario EAC/ETC, commitment coverage, profit/margin forecasting, and executive exception reporting. Time-phased cash flow assumptions, variation registers, risk/contingency logs, FX exposure modules, Power Query folder refresh, and historical snapshot tables are documented under Technical Details as clean optional extensions (and require dedicated source schedules — EAC is never substituted for a payment schedule).
 
 ---
 
-## Technical Reference & Data Governance Architecture
+## Technical Details
 
 <details>
-<summary><strong>Click to expand: 9-Sheet Architecture, Data Flow, Validation Rules (CHK-01 to CHK-11), Calculation Mechanics & Operating SOP</strong></summary>
+<summary><strong>Click to expand: 9-Sheet Architecture, Browser Trial Scope, Data Flow, Validation Rules (CHK-01 to CHK-11), Calculation Mechanics & Operating SOP</strong></summary>
 
-### 1. Nine-Sheet One-Directional Workbook Architecture
+### 1. Nine-Sheet One-Directional Workbook Architecture (Excel Toolkit)
 
-The workbook separates configuration, master data, cumulative source inputs, read-only calculation engines, and executive output to prevent circular dependencies.
+The Excel workbook separates configuration, master data, cumulative source inputs, read-only calculation engines, and executive output to prevent circular dependencies.
 
 | Sheet | Name | Layer | Primary Responsibility |
 |---|---|---|---|
@@ -284,6 +287,8 @@ The workbook separates configuration, master data, cumulative source inputs, rea
 | 07 | `07_EVM_ENGINE` | Calculation | Native WBS EVM, WBS-CBS matrix, and CBS reconciliation (`tbl_EVM_*`). |
 | 08 | `08_FORECAST_ENGINE` | Calculation | Three EAC models, commitment-aware ETC allocation, profit forecast, and chart helpers (`tbl_Forecast_*`). |
 | 09 | `09_EXECUTIVE_DASHBOARD` | Output | Single-page 16:9 management dashboard with KPI gates, charts, slicers, and exception monitoring. |
+
+> **Scope note for the GitHub Pages Browser Trial:** The browser trial (`https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/`) implements a lightweight, representative scenario interface to illustrate how physical progress, actuals, accruals, and commitments interact in EAC/ETC forecasting. It intentionally omits the full 9-sheet table architecture, custom multi-level WBS/CBS uploads, 11-check validation table (`tbl_Validation`), Power Query integration hooks, and printable 16:9 Excel dashboard.
 
 #### Data Flow Diagram
 
@@ -338,15 +343,15 @@ The workbook separates configuration, master data, cumulative source inputs, rea
 
 ### 2. Formula Engineering & Formatting Standards
 
-* **No volatile functions:** Avoids `INDIRECT`, `OFFSET`, `TODAY()`, `NOW()`, and `CELL()`. All reporting cutoffs anchor to `rng_Reporting_Date`.
-* **Structured tables & named ranges:** Uses native Excel Tables (`Ctrl + T`) and `rng_` named ranges for cross-sheet links rather than fragile cell coordinates.
-* **Dynamic engine synchronization (Excel 2019+ safe):** Uses sequential helper columns (`Leaf_Seq` and `Active_Seq`) with `INDEX/MATCH` rather than dynamic-array-only functions. Initial capacity covers approx. 150 active WBS leaf nodes and 500 WBS-CBS mapping rows; `CHK-11` blocks the model if active records exceed engine capacity so rows are never silently truncated.
-* **Color conventions:**
-  * User inputs: Blue font, light blue fill (`#D9E1F2`)
-  * Same-sheet formulas: Black font, white fill
-  * Cross-sheet formulas: Green font, white fill
-  * Helper & validation columns: Light yellow fill (`#FFF2CC`, protected)
-  * Status indicators: Green (`PASS`), Yellow (`WARNING`), Red (`BLOCKED`)
+- **No volatile functions:** Avoids `INDIRECT`, `OFFSET`, `TODAY()`, `NOW()`, and `CELL()`. All reporting cutoffs anchor to `rng_Reporting_Date`.
+- **Structured tables & named ranges:** Uses native Excel Tables (`Ctrl + T`) and `rng_` named ranges for cross-sheet links rather than fragile cell coordinates.
+- **Dynamic engine synchronization (Excel 2019+ safe):** Uses sequential helper columns (`Leaf_Seq` and `Active_Seq`) with `INDEX/MATCH` rather than dynamic-array-only functions. Initial capacity covers approx. 150 active WBS leaf nodes and 500 WBS-CBS mapping rows; `CHK-11` blocks the model if active records exceed engine capacity so rows are never silently truncated.
+- **Color conventions:**
+  - User inputs: Blue font, light blue fill (`#D9E1F2`)
+  - Same-sheet formulas: Black font, white fill
+  - Cross-sheet formulas: Green font, white fill
+  - Helper & validation columns: Light yellow fill (`#FFF2CC`, protected)
+  - Status indicators: Green (`PASS`), Yellow (`WARNING`), Red (`BLOCKED`)
 
 ### 3. Eleven Mandatory Validation Checks (`tbl_Validation`)
 
@@ -357,26 +362,26 @@ The workbook separates configuration, master data, cumulative source inputs, rea
 | `CHK-03` | Every referenced CBS ID exists in `tbl_CBS`. | `BLOCKED` |
 | `CHK-04` | No duplicate Transaction IDs, duplicate active baseline budget keys, or duplicate progress rows. | `BLOCKED` |
 | `CHK-05` | WBS, WBS-CBS matrix, and CBS budget/cost totals reconcile to zero difference. | `BLOCKED` |
-| `CHK-06` | Planned and actual physical progress values remain within 0%–100%. | `BLOCKED` |
+| `CHK-06` | Planned and actual physical progress values remain within $0\%$–$100\%$. | `BLOCKED` |
 | `CHK-07` | Reporting date is populated and consistent with baseline dates (missing date always triggers `BLOCKED`). | `WARNING` / `BLOCKED` |
 | `CHK-08` | Actual cost amounts are populated and currencies match `rng_Project_Currency`. | `BLOCKED` |
 | `CHK-09` | Procurement balances, statuses (`Open` / `Partially Received` / `Closed` / `Cancelled`), currencies, and mapping scope are consistent. | `WARNING` |
 | `CHK-10` | Project BAC is positive and actual costs posted against zero-budget WBS nodes are flagged. | `BLOCKED` |
-| `CHK-11` | Active WBS-CBS allocations sum to 100% per budgeted leaf node and fit within engine row capacity. | `BLOCKED` |
+| `CHK-11` | Active WBS-CBS allocations sum to $100\%$ per budgeted leaf node and fit within engine row capacity. | `BLOCKED` |
 
 **Dashboard Governance Behavior:**
-* `PASS`: Displays all validated KPIs, EAC, ETC, and profit margins.
-* `WARNING`: Displays results alongside an explicit caution banner (e.g., pending FX commitments).
-* `BLOCKED`: Suppresses formal EAC, ETC, forecast profit, and margin cards with `"BLOCKED — Check 01_CONTROL_PANEL"` so corrupted data is never presented as an authoritative forecast.
+- `PASS`: Displays all validated KPIs, EAC, ETC, and profit margins.
+- `WARNING`: Displays results alongside an explicit caution banner (e.g., pending FX commitments).
+- `BLOCKED`: Suppresses formal EAC, ETC, forecast profit, and margin cards with `"BLOCKED — Check 01_CONTROL_PANEL"` so corrupted data is never presented as an authoritative forecast.
 
 ### 4. Key Calculation Mechanics
 
-* **WBS Leaf-Node Protection:** Only leaf nodes (`Is_Leaf_Node = "Yes"`) aggregate into Project BAC, PV, EV, and AC — preventing parent-node double counting.
-* **Accrual Double-Counting Protection:** Cumulative exports must contain all historical posted actuals plus only the *current period's* net outstanding accruals (previously accrued items that have subsequently been posted must be reversed or excluded).
-* **Commitment Eligibility:** Only open commitments matching project currency and valid WBS-CBS mapping enter `Eligible_Comm_Coverage`. Closed/cancelled POs evaluate to zero; currency- or scope-mismatched POs remain visible as `Pending_Verify_Comm` and never offset uncommitted ETC.
-* **Commitment-Aware ETC Allocation:** For each WBS-CBS row, `Alloc_Base = MAX(MAX(0, BAC - AC), Eligible_Open_Comm)`. WBS ETC is allocated proportionally by `Alloc_Base`, falling back to approved `Allocation_Pct` if all bases equal zero. Project totals always satisfy:
+- **WBS Leaf-Node Protection:** Only leaf nodes (`Is_Leaf_Node = "Yes"`) aggregate into Project BAC, PV, EV, and AC — preventing parent-node double counting.
+- **Accrual Double-Counting Protection:** Cumulative exports must contain all historical posted actuals plus only the *current period's* net outstanding accruals (previously accrued items that have subsequently been posted must be reversed or excluded).
+- **Commitment Eligibility:** Only open commitments matching project currency and valid WBS-CBS mapping enter `Eligible_Comm_Coverage`. Closed/cancelled POs evaluate to zero; currency- or scope-mismatched POs remain visible as `Pending_Verify_Comm` and never offset uncommitted ETC.
+- **Commitment-Aware ETC Allocation:** For each WBS-CBS row, `Alloc_Base = MAX(MAX(0, BAC - AC), Eligible_Open_Comm)`. WBS ETC is allocated proportionally by `Alloc_Base`, falling back to approved `Allocation_Pct` if all bases equal zero. Project totals always satisfy:
   $$\sum \text{EAC}_{\text{WBS}} = \sum \text{EAC}_{\text{Matrix}} = \sum \text{EAC}_{\text{CBS}}$$
-* **Zero-EV & Boundary Fallbacks:** All three EAC models include explicit `IF`/`IFERROR` guards for unstarted work packages (`EV = 0`) and non-positive indices. CPI/SPI values where `EV > 0` and denominator is zero are capped at `9.99` as a display convention and interpreted alongside raw monetary values.
+- **Zero-EV & Boundary Fallbacks:** All three EAC models include explicit `IF`/`IFERROR` guards for unstarted work packages ($\text{EV} = 0$) and non-positive indices. $\text{CPI}$/$\text{SPI}$ values where $\text{EV} > 0$ and the denominator is zero are capped at `9.99` as a display convention and interpreted alongside raw monetary values.
 
 ### 5. Operating SOP: Cumulative Data Replacement
 
@@ -384,46 +389,62 @@ The workbook separates configuration, master data, cumulative source inputs, rea
 1. In `01_CONTROL_PANEL`, update `Reporting_Date`, `Last_Update_Date`, `Baseline_Version`, `EAC_Method`, and set `Update_Status = Draft`.
 2. Clear only the editable blue input columns in Sheets `03–06`, keeping headers and protected formula columns intact.
 3. Paste the latest complete cumulative ERP, accounting, procurement, and progress exports using **Paste Values** (never append new cumulative exports underneath old ones).
-4. Add any new WBS/CBS codes in `02_PROJECT_STRUCTURE` and verify allocations sum to 100%.
+4. Add any new WBS/CBS codes in `02_PROJECT_STRUCTURE` and verify allocations sum to $100\%$.
 5. Press `Ctrl + Alt + F5`, inspect `tbl_Validation`, and resolve any `BLOCKED` items.
 6. Set `Update_Status = Finalized` and export `09_EXECUTIVE_DASHBOARD` as a static PDF archive.
 
 #### Optional Extensions & Power Query Automation (Phase 1 / Phase 2 Architecture)
-* **Power Query Standardized Import:** Teams with consistent ERP export schemas can connect four queries (`pq_Budget`, `pq_Actuals`, `pq_Commitments`, `pq_Progress`) to a fixed folder (`rng_Source_Folder`) so monthly updates reduce to replacing source files and clicking `Data > Refresh All`.
-* **Optional Financial & Historical Extensions:** The data model supports clean optional extensions without altering the core EVM/EAC calculation chain — including `tbl_History_Snapshot` (append-only month-end log for CPI/SPI/EAC trends), `tbl_Variations` (only `Approved` variations enter formal revenue), `tbl_Cashflow_Assumptions` (protected by a `NO PAYMENT PLAN PROVIDED` gate so EAC is never treated as payment timing), `tbl_Risks`, `tbl_Contingency`, and `tbl_FX`.
+- **Power Query Standardized Import:** Teams with consistent ERP export schemas can connect four queries (`pq_Budget`, `pq_Actuals`, `pq_Commitments`, `pq_Progress`) to a fixed folder (`rng_Source_Folder`) so monthly updates reduce to replacing source files and clicking `Data > Refresh All`.
+- **Optional Financial & Historical Extensions:** The data model supports clean optional extensions without altering the core EVM/EAC calculation chain — including `tbl_History_Snapshot` (append-only month-end log for CPI/SPI/EAC trends), `tbl_Variations` (only `Approved` variations enter formal revenue), `tbl_Cashflow_Assumptions` (protected by a `NO PAYMENT PLAN PROVIDED` gate so EAC is never treated as payment timing), `tbl_Risks`, `tbl_Contingency`, and `tbl_FX`.
 
 </details>
 
 ---
 
+## Questions, Feedback & Ongoing Product Updates
+
+This workbook is maintained and improved through practical field use and user feedback. If you use the tool, you can ask questions, suggest improvements, report technical issues, or follow product updates through the links below:
+
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/EPC-Project-Controls-Financial-Forecasting/issues/new?template=bug_report.yml) *(please include the affected workflow, Excel version/OS, and steps to reproduce)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+_Privacy reminder: Share synthetic or anonymized sample data only. Do not publish unredacted ERP/accounting exports, purchase order logs, subcontractor pricing, invoices, contract schedules, client or vendor identities, or confidential project financials in public GitHub Issues or Discussions. Column headers, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual outputs are usually sufficient to reproduce an issue. For the browser trial experience, do not enter confidential production data unless you have independently reviewed its current data-handling behavior and confirmed it is appropriate for your use; this README does not claim that browser inputs are processed solely on your device or never transmitted or retained._
+
+---
+
 ## About Theseus Workshop
 
-**Professional Knowledge, Made Practical.**  
-*Practical Tools. Clear Decisions. Less Repetitive Work.*
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-This toolkit is **Made by Theseus Workshop** — a curated workshop guided by a simple creed: *Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make rigorous analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-Across construction and project controls, inventory and supply chain, finance and cash flow, pricing and costing, and operational planning, we turn multi-variable domain methods into lightweight, transparent tools that working teams can actually put to use.
+- **Get this tool:** [EPC Project Controls & Financial Forecasting Toolkit](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_about)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com) | [GitHub Repositories](https://github.com/HyVoid)
 
-* 🧭 **Explore more practical tools:** [Theseus Workshop](https://theseusworkshop.com) | [More GitHub Repositories](https://github.com/HyVoid)
+### Companion Tools
 
-## Ongoing Support, Bug Fixes & Product Updates
+- **[Construction Estimating & BOQ Pricing Workbench](https://github.com/HyVoid/construction-estimating):** Build structured Bills of Quantities (BOQ), unit-rate buildups, and pre-award cost estimates that feed cleanly into your post-award EPC project baseline.
 
-As a flagship **Theseus Workshop** product, this workbook is actively maintained and continuously refined based on real-world user feedback. Use the channels below so we can resolve issues quickly and keep your workflow running smoothly:
-
-- **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/EPC-Project-Controls-Financial-Forecasting/issues/new?template=bug_report.yml). Include the affected workflow, Excel version/OS, and steps to reproduce.
-- **Ask a usage question:** [Theseus Workshop Community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements & updates:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-### Privacy & Safe Examples
-
-Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
-
-Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
-
-For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
+---
 
 ## License
 
-This repository's documentation and open-source components are licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for the complete license terms.
+This repository's documentation and open-source repository components (including the browser trial source files where present) are licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for the complete license terms.
+
+The downloadable commercial **EPC Project Controls & Financial Forecasting Toolkit (`.xlsx`)** distributed through Theseus Workshop is governed by its separate commercial purchase and license terms rather than the repository's Apache License 2.0.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project cost control and financial forecasting clearer, smoother, and more rewarding.
