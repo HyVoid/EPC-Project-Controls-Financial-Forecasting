@@ -1,0 +1,90 @@
+name: "Bug Report / Calculation Issue"
+description: "Report a reproducible formula error, validation edge case, or browser demo issue."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this toolkit accurate and dependable.
+        Do not paste confidential contract values, real client/vendor names, private email addresses, or unredacted project records. Use sample or rounded numbers.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Which version are you using?"
+      options:
+        - "Free Browser Version (GitHub Pages)"
+        - "Downloadable Excel Toolkit (.xlsx)"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Workbook or tool version"
+      description: "Include the workbook build, download date, browser demo version, or Not sure."
+      placeholder: "e.g. downloaded 2026-12-14; Excel toolkit v1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Excel Version, OS, or Browser"
+      placeholder: "e.g. Excel 365 on Windows / Excel 2019 / Chrome on macOS"
+    validations:
+      required: true
+
+  - type: input
+    id: worksheet
+    attributes:
+      label: "Affected worksheet, screen, field, or workflow"
+      placeholder: "e.g. Cost Forecast, Dashboard, Open PO field, or browser screen"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_result
+    attributes:
+      label: "Expected result"
+      description: "Describe the expected calculation, validation status, or browser behavior."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual_result
+    attributes:
+      label: "Actual result"
+      description: "Describe the unexpected result, validation status (PASS/WARNING/BLOCKED), or formula behavior."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the smallest repeatable sequence using anonymized sample inputs."
+      placeholder: |
+        1. Open the relevant sheet or browser screen.
+        2. Enter sample values.
+        3. Run the forecast or control check.
+        4. Observe the unexpected result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safe_example
+    attributes:
+      label: "Synthetic example (optional)"
+      description: "Share minimal sample numbers such as BAC, EV, AC, Open PO, and Reporting Date. Do not attach confidential records."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy confirmation"
+      options:
+        - label: "I confirm this report contains no personal data, confidential contract values, credentials, or unredacted business records."
+          required: true
