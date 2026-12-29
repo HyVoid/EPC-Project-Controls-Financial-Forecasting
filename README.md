@@ -12,9 +12,9 @@
 
 Designed for EPC Project Managers, Project Controls Engineers, and Commercial Leads, the workbook reconciles multi-source accounting, procurement, and site progress exports into a dual-dimension $\text{WBS} \times \text{CBS}$ Earned Value Management (EVM) engine, three Estimate at Completion (EAC) scenarios, commitment-aware Estimate to Complete (ETC) tracking, and an 11-check data-governance gate — all in native Microsoft Excel with zero VBA macros.
 
-> **Try the workflow:** 🌐 **[Open the Interactive Browser Trial Experience](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)** — Explore a representative EPC forecasting workflow in your browser to see how physical progress, actuals, and open commitments affect EAC and final margin. This browser trial demonstrates the problem-solving process; it does not include the full 9-sheet analysis, custom WBS-CBS reconciliation, or automated governance checks of the Excel workbook.
+> **Try the workflow:** 🌐 **[Open the Interactive Browser Trial Experience](https://hyvoid.github.io/EPC-Project-Controls-Financial-Forecasting/)**. Explore a representative EPC forecasting workflow in your browser to see how physical progress, actuals, and open commitments affect EAC and final margin. This browser trial demonstrates the problem-solving process; it does not include the full 9-sheet analysis, custom WBS-CBS reconciliation, or automated governance checks of the Excel workbook.
 >
-> **Use the Excel workbook:** 📥 **[Get the Downloadable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_hero)** — Built for ongoing weekly or monthly EPC reporting, local offline project files, custom $\text{WBS} \times \text{CBS}$ cost structures, 11 automated validation checks (`PASS` / `WARNING` / `BLOCKED`), and printable 16:9 executive summaries. Includes a 30-day, no-questions-asked money-back guarantee.
+> **Use the Excel workbook:** 📥 **[Get the Downloadable Excel Toolkit (.xlsx)](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_hero)**. Built for ongoing weekly or monthly EPC reporting, local offline project files, custom $\text{WBS} \times \text{CBS}$ cost structures, 11 automated validation checks (`PASS` / `WARNING` / `BLOCKED`), and printable 16:9 executive summaries. Includes a 30-day, no-questions-asked money-back guarantee.
 
 ---
 
@@ -416,12 +416,13 @@ _Privacy reminder: Share synthetic or anonymized sample data only. Do not publis
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make rigorous analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [EPC Project Controls & Financial Forecasting Toolkit](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_about)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com) | [GitHub Repositories](https://github.com/HyVoid)
+- **Get this workbook:** [View EPC Project Controls in the Workshop](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_about)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -437,14 +438,19 @@ The downloadable commercial **EPC Project Controls & Financial Forecasting Toolk
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View EPC Project Controls in the Workshop](https://theseusworkshop.com/l/luakp?utm_source=github&utm_medium=readme_about) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project cost control and financial forecasting clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
